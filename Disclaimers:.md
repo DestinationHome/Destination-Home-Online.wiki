@@ -1,0 +1,2 @@
+
+Despite the lengthy development of the Destination Home project, there will unfortunately still be some missing services & functions at or after release. These missing features will be documented in this thread. However, as time progresses such services *may* come back to Home once the necessary backend implementations have been created for our production servers.
