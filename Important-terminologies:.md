@@ -1,5 +1,7 @@
 # This section will give a general synopsis of some key terminologies that I think are important for users who might be new to the PS3 console modding scene.
 
+![NPIA00010_screenshot_2022_05_04_21_00_25](https://user-images.githubusercontent.com/67494727/166850006-f19493d8-c59b-442e-b059-3740df02ff27.png)
+
 - **CFW:** **Custom Firmware** or *CFW* for short allows you to run unsigned code/homebrew on your PS3 system.
 - **HFW:** **Hybrid Firmware** or *HFW* for short allows the end-user to run unsigned code/homebrew on your PS3 system. As a side note users will need to have HFW & HEN enabled in order to install PlayStation Home.
 - **HEN:** **HEN** stands for _Homebrew Enabler_, which sounds exactly like its primary function. It allows users to run homebrew!
