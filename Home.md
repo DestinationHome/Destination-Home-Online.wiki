@@ -10,9 +10,7 @@
 🌐 | Destination Home Public DNS Setting: *Soon to be announced*.
 :---: | :---
 
-
-![NPIA00005_screenshot_2022_04_27_22_05_25](https://user-images.githubusercontent.com/67494727/165727137-22142bb8-ff30-473c-afde-3e71f6fbdf8e.png)
-
+![PlayStationÂ®Home_11](https://user-images.githubusercontent.com/67494727/166852276-faee16f7-3c1a-47a5-99a7-7e3576867c9b.png)
 
 <h1 align="center">📖 Table of Contents 📖</h1>
 <a href="https://github.com/DestinationHome/Destination-Home-Online/wiki/Disclaimers:">Disclaimers</a> |	
