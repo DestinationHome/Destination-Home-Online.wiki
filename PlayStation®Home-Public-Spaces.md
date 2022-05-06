@@ -7,541 +7,365 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
 <h1 align="center">🗼 Public Scene List</h1>  
 
 
-<div align="center">
-
-🌐 Region Legend&nbsp;&nbsp;&nbsp; | 
-:---: | 
-|:us: SCEA = North America  |
-| :european_union: SCEE = Europe   |
-| :jp: SCEJ = Japan |
-| :earth_asia: SCEAsia = Asia  |
-
-<div align="center">
-
-
-
-Public Scene Name | </br> Icon | </br></br>Region
-:---: | :---: |:---:
-</br>The Hub</br> |  | </br>right
-</br>Central Plaza</br>| ![large_en-US_T032](https://user-images.githubusercontent.com/67494727/166920193-bfa1b1c8-b977-4935-84ef-1a457a839db0.png) | </br></br> SCEA
-</br>The Hub</br> |  | </br>right
-</br>LocoRoco - MuiMui Ship</br> | ![333536265_DAT](https://user-images.githubusercontent.com/67494727/166913806-4a170e5a-4f1b-40e3-818f-f6c09103906e.PNG) | </br> SCEA/SCEE/SCEJ/SCEAsia
-</br>Pier Park</br> | center | </br> SCEA/SCEE/SCEAsia
-</br>Adventure District</br> | center | </br> SCEA/SCEE/SCEAsia
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-</br>The Hub</br> | center | </br>right
-
-
-</td>
+<table>
+    <tr>
+        <th>Home Space</th>
+        <th>Icon</th>
+        <th>EU</th>
+        <th>US</th>
+        <th>JP</th>
+        <th>HK</th>
+    </tr>
+    <tr>
+        <th>3D Dot Heroes</th>
+        <th></th>
+        <th>-</th>
+        <th>-</th>
+        <th>November 4 2010</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>3D Dot Heroes - Upstairs</th>
+        <th></th>
+        <th>-</th>
+        <th>-</th>
+        <th>November 4 2010</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Abandoned Docks of Empire City</th>
+        <th></th>
+        <th>July 2 2009</th>
+        <th>July 2 2009</th>
+        <th>-</th>
+        <th>July 2 2009</th>
+    </tr>
+    <tr>
+        <th>Abstergo Labs</th>
+        <th></th>
+        <th>March 25 2010</th>
+        <th>March 25 2010</th>
+        <th>August 5 2010</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Acorn Meadows Park</th>
+        <th></th>
+        <th>May 1 2013</th>
+        <th>May 1 2013</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Alpha Zone 1 - Adventure Lobby</th>
+        <th></th>
+        <th>July 2 2009</th>
+        <th>July 2 2009</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Alpha Zone 1 - Game Test Area</th>
+        <th></th>
+        <th>July 2 2009</th>
+        <th>July 2 2009</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Alpha Zone 1 - Maximum Tilt Lobby</th>
+        <th></th>
+        <th>July 2 2009</th>
+        <th>July 2 2009</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Assassin's Hideout</th>
+        <th></th>
+        <th>March 25 2010</th>
+        <th>March 25 2010</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Audi Concert Hall</th>
+        <th></th>
+        <th>December 1 2011</th>
+        <th>-</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Audi Home Terminal</th>
+        <th></th>
+        <th>December 17 2009</th>
+        <th>-</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Audi S1 Sledge Multiplayer</th>
+        <th></th>
+        <th>April 7 2011</th>
+        <th>-</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Audi Vertical Run</th>
+        <th></th>
+        <th>December 17 2009</th>
+        <th>-</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Aurora</th>
+        <th></th>
+        <th>March 17 2011</th>
+        <th>March 17 2011</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Bomberman Dome</th>
+        <th></th>
+        <th>December 9 2010</th>
+        <th>January 6 2011</th>
+        <th>November 26 2010</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Bowling Alley</th>
+        <th></th>
+        <th>December 11 2008</th>
+        <th>December 11 2008</th>
+        <th>December 11 2008</th>
+        <th>December 11 2008</th>
+    </tr>
+    <tr>
+        <th>Buzz!: HQ</th>
+        <th></th>
+        <th>July 16 2009</th>
+        <th>July 16 2009</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>BUZZ!: Studio</th>
+        <th>https://user-images.githubusercontent.com/67494727/166986513-ffbda6db-2886-4c1f-b085-21d43faab490.PNG</th>
+        <th>July 16 2009</th>
+        <th>July 16 2009</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Capcom Sky Lounge - Entrance</th>
+        <th></th>
+        <th>-</th>
+        <th>-</th>
+        <th>May 20 2010</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Capcom Sky Lounge - Event Hall</th>
+        <th>https://user-images.githubusercontent.com/67494727/166986426-8820cd85-2e99-4a29-b23e-e884234fb6b9.PNG</th>
+        <th>-</th>
+        <th>-</th>
+        <th>May 20 2010</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Capcom Sky Lounge - Level 2</th>
+        <th></th>
+        <th>-</th>
+        <th>-</th>
+        <th>May 20 2010</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Cinema Auditorium</th>
+        <th></th>
+        <th>December 11 2008</th>
+        <th>December 11 2008</th>
+        <th>December 11 2008</th>
+        <th>December 11 2008</th>
+    </tr>
+    <tr>
+        <th>Clearasil Kart Racing</th>
+        <th></th>
+        <th>-</th>
+        <th>April 17 2013</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Club Fight Night</th>
+        <th></th>
+        <th>July 16 2009</th>
+        <th>July 16 2009</th>
+        <th>October 9 2009</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Club Luminosity</th>
+        <th></th>
+        <th>July 17 2013</th>
+        <th>July 10 2013</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Cogs Sky Platform</th>
+        <th></th>
+        <th>November 10 2011</th>
+        <th>November 10 2011</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Conspiracy</th>
+        <th></th>
+        <th>-</th>
+        <th>January 20 2011</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>D2O District</th>
+        <th></th>
+        <th>November 21 2012</th>
+        <th>November 21 2012</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>David Guetta - Vidzone</th>
+        <th></th>
+        <th>July 31 2013</th>
+        <th>September 4 2013</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Dazzling Neon Downtown</th>
+        <th></th>
+        <th>June 5 2013</th>
+        <th>-</th>
+        <th>December 15 2011</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Dead Nation</th>
+        <th></th>
+        <th>February 3 2011</th>
+        <th>February 3 2011</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Diesel Museum</th>
+        <th></th>
+        <th>December 5 2012</th>
+        <th>January 30 2013</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Disgaea 4 Lounge</th>
+        <th></th>
+        <th>January 18 2012</th>
+        <th>-</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Doublesix Lobby - Burn Zombie Burn</th>
+        <th></th>
+        <th>July 30 2009</th>
+        <th>July 30 2009</th>
+        <th>-</th>
+        <th>July 30 2009</th>
+    </tr>
+    <tr>
+        <th>Dragon's Green - Minigolf Space</th>
+        <th></th>
+        <th>September 16 2010</th>
+        <th>September 16 2010</th>
+        <th>September 16 2010</th>
+        <th>September 16 2010</th>
+    </tr>
+    <tr>
+        <th>Dream Central</th>
+        <th></th>
+        <th>February 27 2013</th>
+        <th>February 27 2013</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>E3 2013 Booth</th>
+        <th></th>
+        <th>June 12 2013</th>
+        <th>June 12 2013</th>
+        <th>June 12 2013</th>
+        <th>June 12 2013</th>
+    </tr>
+    <tr>
+        <th>E3 Booth 2012</th>
+        <th></th>
+        <th>June 5 2012</th>
+        <th>June 5 2012</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>E3® 2011 Booth</th>
+        <th></th>
+        <th>June 7 2011</th>
+        <th>June 7 2011</th>
+        <th>June 7 2011</th>
+        <th>June 7 2011</th>
+    </tr>
+    <tr>
+        <th>E3® 2011 Theater</th>
+        <th></th>
+        <th>June 7 2011</th>
+        <th>June 2 2011</th>
+        <th>June 2 2011</th>
+        <th>June 2 2011</th>
+    </tr>
+    <tr>
+        <th>EA SPORTS Complex Green Poker Room</th>
+        <th></th>
+        <th>April 23 2009</th>
+        <th>April 23 2009</th>
+        <th>October 9 2009</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>EA SPORTS Complex Red Poker Room</th>
+        <th></th>
+        <th>July 2 2009</th>
+        <th>July 2 2009</th>
+        <th>October 9 2009</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>EA SPORTS Golf Complex</th>
+        <th></th>
+        <th>July 2 2009</th>
+        <th>July 2 2009</th>
+        <th>October 9 2009</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>EA Sports Racing Complex</th>
+        <th></th>
+        <th>April 23 2009</th>
+        <th>April 23 2009</th>
+        <th>October 9 2009</th>
+        <th>-</th>
+    </tr>
+</table>
