@@ -121,7 +121,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Aurora</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Aurora_Non_SCEJ_568D_1E32/large_T056.png"/></td>
         <th>March 17 2011</th>
         <th>March 17 2011</th>
         <th>-</th>
