@@ -1,7 +1,12 @@
 <h1 align="center">🌐 Destination Home Online Official Wiki</h1>
 
 <p align="center">
-<a href="https://discord.gg/QguSBT3"><img src="https://img.shields.io/badge/Discord-Destination%20Home-%235865F2"></a>
+  <a href="https://discord.gg/QguSBT3"><img src="https://img.shields.io/badge/Discord-Destination%20Home-%235865F2"></a>
+    <a href="https://github.com/DestinationHome/Destination-Home-Online/graphs/contributors" alt="Contributors">
+        <img src="https://img.shields.io/github/contributors/DestinationHome/Destination-Home-Online" /></a>
+    <a href="https://twitter.com/intent/follow?screen_name=shields_io">
+        <img src="https://img.shields.io/twitter/follow/DestinPsHome?style=social&logo=twitter"
+            alt="Follow us on Twitter"></a>
 </p>
 
 ★ | Welcome to the official guide on how users can re-experience [PlayStation®Home](https://en.wikipedia.org/wiki/PlayStation_Home) online on the original PS3 &amp; [RPCS3](https://rpcs3.net/). To stay up to date on the project please follow our Discussions page on our [Github](https://github.com/DestinationHome/Destination-Home-Online/discussions), as our Community Manager will post the latest news in regards to new Home updates.
