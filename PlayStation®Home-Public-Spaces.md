@@ -10,14 +10,14 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     <tr>
         <th>Home Space</th>
         <th>Icon</th>
-        <th>EU</th>
-        <th>US</th>
-        <th>JP</th>
-        <th>HK</th>
+        <th>:eu: EU</th>
+        <th>:us: US</th>
+        <th>:jp: JP</th>
+        <th>:hong_kong: HK</th>
     </tr>
     <tr>
         <th>3D Dot Heroes</th>	
-        <th><img src="https://cdn.discordapp.com/attachments/870285765203099689/971950682695413810/844621593_DAT.PNG"/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/J_FS_3DDGH_1_181D_4365/large_T031.png"/></td>
         <th>-</th>
         <th>-</th>
         <th>November 4 2010</th>
@@ -25,7 +25,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>3D Dot Heroes - Upstairs</th>
-        <th><img src=""/></td>
+        <th><img src="https://cdn.discordapp.com/attachments/870285765203099689/971950682695413810/844621593_DAT.PNG"/></td>
         <th>-</th>
         <th>-</th>
         <th>November 4 2010</th>
@@ -33,7 +33,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Abandoned Docks of Empire City</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/inFamous_Space_8C52_ADC9/large.png"/></td>
         <th>July 2 2009</th>
         <th>July 2 2009</th>
         <th>-</th>
@@ -97,7 +97,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Audi Home Terminal</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/AudiHub_231D_83AC/large_T056.png"/></td>
         <th>December 17 2009</th>
         <th>-</th>
         <th>-</th>
@@ -105,7 +105,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Audi S1 Sledge Multiplayer</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Audi_Sled_D1B8_AAB8/large_T031.png"/></td>
         <th>April 7 2011</th>
         <th>-</th>
         <th>-</th>
@@ -113,7 +113,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Audi Vertical Run</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/AudiVrun_152E_D24C/large_T032.png"/></td>
         <th>December 17 2009</th>
         <th>-</th>
         <th>-</th>
@@ -129,7 +129,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Bomberman Dome</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEE_HUDSONBomberman_24A6_49CF/large_T031.png"/></td>
         <th>December 9 2010</th>
         <th>January 6 2011</th>
         <th>November 26 2010</th>
@@ -137,7 +137,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Bowling Alley</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Game_Space/large_en-US_T031.png"/></td>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -209,7 +209,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Club Luminosity</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/166986431-cfbc0a96-5840-4ded-83aa-d69ba505b331.PNG"/></td>
         <th>July 17 2013</th>
         <th>July 10 2013</th>
         <th>-</th>
@@ -225,7 +225,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Conspiracy</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Alien_Casino_2F50_ABC/large_T033.png"/></td>
         <th>-</th>
         <th>January 20 2011</th>
         <th>-</th>
