@@ -225,7 +225,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Conspiracy</th>
-        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Alien_Casino_2F50_ABC/large_T033.png"/></td>
+        <th><img src=""/></td>
         <th>-</th>
         <th>January 20 2011</th>
         <th>-</th>
@@ -369,7 +369,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
    <tr>
         <th>Events Landing</th>
-        <th>Icons</th>
+        <th><img src=""/></td>
         <th>March 4 2010</th>
         <th>-</th>
         <th>-</th>
@@ -377,7 +377,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Events Landing - Hustle Kings</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>March 4 2010</th>
         <th>-</th>
         <th>-</th>
@@ -385,7 +385,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>F.U.B.A.R</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>October 31 2012</th>
         <th>October 17 2012</th>
         <th>-</th>
@@ -393,7 +393,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Far Cry 2: Reuben's Office</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>January 22 2009</th>
         <th>December 11 2008</th>
         <th>-</th>
@@ -401,7 +401,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Far Cry 2: Train Station</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>January 22 2009</th>
         <th>October 16 2008</th>
         <th>-</th>
@@ -409,7 +409,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Feva Arena</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>June 3 2010</th>
         <th>June 3 2010</th>
         <th>December 3 2009</th>
@@ -417,7 +417,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Feva Arena Pitch</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>June 3 2010</th>
         <th>June 3 2010</th>
         <th>March 18 2010</th>
@@ -425,7 +425,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Ford Showroom</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>June 16 2011</th>
         <th>-</th>
@@ -433,7 +433,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>GAME Moonbase</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>March 18 2010</th>
         <th>-</th>
         <th>-</th>
@@ -441,7 +441,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>GamesCom 2010</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 19 2010</th>
         <th>August 19 2010</th>
         <th>-</th>
@@ -449,7 +449,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Gamescom 2011</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 16 2011</th>
         <th>August 16 2011</th>
         <th>-</th>
@@ -457,7 +457,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Gathering Place for Spelunkers</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>November 25 2010</th>
         <th>March 19 2009</th>
@@ -465,7 +465,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Glittering Sands Beach</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 30 2012</th>
         <th>-</th>
         <th>June 27 2012</th>
@@ -473,7 +473,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Granzella Edo Lounge</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>January 18 2012</th>
         <th>January 5 2012</th>
         <th>August 11 2011</th>
@@ -481,7 +481,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Guitar Hero: Backstage</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>March 26 2009</th>
         <th>-</th>
@@ -489,7 +489,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Halloween Home Square 2012</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>October 25 2012</th>
         <th>October 25 2012</th>
         <th>-</th>
@@ -497,7 +497,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hed Kandi Event Space</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>November 30 2012</th>
         <th>-</th>
         <th>-</th>
@@ -505,7 +505,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hexalon Village</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>January 9 2013</th>
         <th>December 19 2012</th>
         <th>-</th>
@@ -513,7 +513,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Home Grown Laboratory</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>September 12 2012</th>
         <th>October 31 2012</th>
         <th>-</th>
@@ -521,7 +521,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Home Square</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -529,7 +529,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Home Theatre</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -537,7 +537,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hot Shots Golf</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>June 18 2009</th>
         <th>October 1 2009</th>
         <th>December 11 2008</th>
@@ -545,7 +545,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hot Zone</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>May 16 2012</th>
         <th>May 16 2012</th>
         <th>May 16 2012</th>
@@ -553,7 +553,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hudson Gate</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>September 2 2010</th>
         <th>September 9 2010</th>
         <th>July 15 2010</th>
@@ -561,7 +561,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hudson Theatre</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>September 2 2010</th>
         <th>September 9 2010</th>
         <th>-</th>
@@ -569,7 +569,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>iDOLM@STER: Live</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>January 28 2010</th>
@@ -577,7 +577,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem - Castle Walls</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>May 20 2010</th>
@@ -585,7 +585,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem - Waiting Battle Field</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>November 18 2010</th>
@@ -593,7 +593,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem Dokisui Lounge - Japanese School</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>May 30 2011</th>
@@ -601,7 +601,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem Labyrinth</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>April 1 2010</th>
@@ -609,7 +609,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem Market</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>February 25 2010</th>
@@ -617,7 +617,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem Square</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>June 3 2010</th>
         <th>January 14 2010</th>
         <th>February 26 2009</th>
@@ -625,7 +625,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Kasabian Event Space</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>September 15 2011</th>
         <th>-</th>
         <th>-</th>
@@ -633,7 +633,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Konami Penthouse</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>November 25 2010</th>
         <th>-</th>
@@ -641,7 +641,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Liar Game</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>February 11 2010</th>
@@ -649,7 +649,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>LittleBigDerby</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>November 11 2010</th>
         <th>November 11 2010</th>
         <th>-</th>
@@ -657,7 +657,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>LittleBigPlanet Prius Game</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>March 17 2011</th>
         <th>-</th>
@@ -665,7 +665,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>LittleBigPlanet™ Playground</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>May 13 2010</th>
         <th>May 13 2010</th>
         <th>May 13 2010</th>
@@ -673,7 +673,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Lockwood Gift Shop</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>October 10 2012</th>
         <th>-</th>
@@ -681,7 +681,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Lockwood Publishing Showcase</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>September 29 2011</th>
         <th>September 29 2011</th>
         <th>-</th>
@@ -689,7 +689,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>LOOT Space Station</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>April 7 2011</th>
         <th>-</th>
@@ -697,7 +697,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Magic: The Gathering</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 10 2011</th>
         <th>February 10 2011</th>
         <th>-</th>
@@ -705,7 +705,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mao's Room</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>June 10 2010</th>
         <th>April 23 2009</th>
@@ -713,7 +713,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mercia: Fractured Realms</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 30 2012</th>
         <th>August 30 2012</th>
         <th>-</th>
@@ -721,7 +721,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mishima Zaibatsu - Recreation Floor</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>October 29 2009</th>
         <th>October 22 2009</th>
         <th>October 29 2009</th>
@@ -729,7 +729,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>ModNation™ Club</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>May 27 2010</th>
         <th>May 27 2010</th>
         <th>-</th>
@@ -737,7 +737,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Monster Japon Fishing Space</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>December 8 2011</th>
@@ -745,7 +745,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mos Eisley Cantina</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 5 2010</th>
         <th>August 5 2010</th>
         <th>-</th>
@@ -753,7 +753,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>MotorStorm Carrier</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 18 2010</th>
         <th>February 18 2010</th>
         <th>April 29 2010</th>
@@ -761,7 +761,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>MotorStorm Sphere</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 13 2009</th>
         <th>August 13 2009</th>
         <th>-</th>
@@ -769,7 +769,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mui Mui Crusier</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 18 2010</th>
         <th>February 18 2010</th>
         <th>January 7 2010</th>
@@ -777,7 +777,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Music Cafe</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>December 11 2008</th>
@@ -785,7 +785,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Namco Arcade Center</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>July 16 2009</th>
         <th>December 11 2008</th>
@@ -793,7 +793,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Namco Theatre</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>July 16 2009</th>
         <th>December 11 2008</th>
@@ -801,7 +801,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>No Man's Land</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>July 25 2012</th>
         <th>June 20 2012</th>
         <th>-</th>
@@ -809,7 +809,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Nobunaga's Ambition Online</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>December 16 2010</th>
@@ -817,7 +817,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Novus Prime</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 2 2010</th>
         <th>December 2 2010</th>
         <th>-</th>
@@ -825,7 +825,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>nRage</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>March 7 2012</th>
         <th>March 7 2012</th>
         <th>March 7 2012</th>
@@ -833,7 +833,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Ooblag's Alien Casino</th>
-        <th></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Alien_Casino_2F50_ABC/large_T033.png"/></td>
         <th>-</th>
         <th>August 11 2011</th>
         <th>-</th>
@@ -841,7 +841,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Peakvox Labs</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>April 10 2013</th>
         <th>February 13 2013</th>
         <th>August 25 2011</th>
@@ -857,7 +857,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Peakvox Ninja</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 19 2012</th>
         <th>January 9 2013</th>
         <th>April 25 2012</th>
@@ -865,7 +865,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Pet Shop</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>December 12 2012</th>
         <th>-</th>
@@ -873,7 +873,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Pier Park</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>November 3 2011</th>
         <th>November 3 2011</th>
         <th>-</th>
@@ -881,7 +881,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>PixelJunk Exhibition</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 4 2010</th>
         <th>October 9 2009</th>
         <th>September 24 2009</th>
@@ -889,7 +889,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>PixelJunk Shooter Mother Ship Hangar</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 4 2010</th>
         <th>December 17 2009</th>
         <th>January 14 2010</th>
@@ -897,7 +897,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>PlayStation Minis</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>July 8 2010</th>
         <th>July 8 2010</th>
         <th>-</th>
@@ -905,7 +905,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>PlayStation Network Sphere</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 16 2010</th>
         <th>-</th>
         <th>-</th>
@@ -913,7 +913,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>PlayStation Vita Lounge</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 15 2012</th>
         <th>-</th>
         <th>-</th>
@@ -921,7 +921,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>PlayStation® E3™ Booth 2010</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>June 15 2010</th>
         <th>June 15 2010</th>
         <th>-</th>
@@ -929,7 +929,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Pottermore - Diagon Alley</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>April 3 2013</th>
         <th>April 3 2013</th>
         <th>-</th>
@@ -937,7 +937,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Pottermore - Hogwarts Express</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>April 3 2013</th>
         <th>April 3 2013</th>
         <th>-</th>
@@ -945,7 +945,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Presentation Podium [PlayStation Move]</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 12 2010</th>
         <th>September 2 2010</th>
         <th>-</th>
@@ -953,7 +953,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Private PlayStation Plus Club</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 2 2010</th>
         <th>-</th>
         <th>-</th>
@@ -961,7 +961,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Radd&amp;Son; Garage Rooftop</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>November 28 2012</th>
         <th>November 28 2012</th>
         <th>-</th>
@@ -969,7 +969,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Ratchet &amp; Clank: Time Travelers</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>October 15 2009</th>
         <th>October 15 2009</th>
         <th>November 19 2009</th>
@@ -977,7 +977,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Red Bull Air Race</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>January 8 2009</th>
         <th>January 8 2009</th>
         <th>-</th>
@@ -985,7 +985,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Red Bull Beach</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>November 26 2009</th>
         <th>November 26 2009</th>
         <th>-</th>
@@ -993,7 +993,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Red Bull Illume</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>November 26 2009</th>
         <th>November 26 2009</th>
         <th>-</th>
@@ -1001,7 +1001,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Resident Evil 5 Studio Lot</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>March 5 2009</th>
         <th>March 5 2009</th>
         <th>March 5 2009</th>
@@ -1009,7 +1009,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Resistance 3 Diner</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>September 8 2011</th>
         <th>September 8 2011</th>
         <th>-</th>
@@ -1017,7 +1017,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Resistance Station</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>May 21 2009</th>
         <th>May 21 2009</th>
         <th>September 10 2009</th>
@@ -1025,7 +1025,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>S.I.N.'s Secret Base from Street Fighter IV</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>October 9 2009</th>
         <th>October 23 2009</th>
         <th>July 30 2009</th>
@@ -1033,7 +1033,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Salt Shooter Game</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 17 2009</th>
         <th>December 17 2009</th>
         <th>July 1 2010</th>
@@ -1041,7 +1041,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sangokushi Online</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>February 11 2010</th>
@@ -1049,7 +1049,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Seaside of Memories</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>August 26 2010</th>
         <th>March 4 2010</th>
         <th>August 13 2009</th>
@@ -1057,7 +1057,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Serenity Plaza</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>June 26 2013</th>
         <th>July 3 2013</th>
         <th>-</th>
@@ -1065,7 +1065,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Shopping Centre</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -1073,7 +1073,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Singstar Store</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>November 18 2010</th>
         <th>-</th>
         <th>-</th>
@@ -1081,7 +1081,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SIREN Lounge</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>April 1 2010</th>
         <th>May 7 2009</th>
         <th>December 11 2008</th>
@@ -1089,7 +1089,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Slap Happy Sam's Stage Show</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>January 20 2011</th>
         <th>-</th>
@@ -1097,7 +1097,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SOCOM: Opposing Force</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>April 15 2010</th>
         <th>April 15 2010</th>
         <th>-</th>
@@ -1105,7 +1105,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SOCOM: Tactical Operations Center</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>July 2 2009</th>
         <th>June 18 2009</th>
         <th>August 27 2009</th>
@@ -1113,7 +1113,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sodium One</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 17 2009</th>
         <th>December 17 2009</th>
         <th>July 1 2010</th>
@@ -1121,7 +1121,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sodium Training</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>April 22 2010</th>
         <th>April 22 2010</th>
         <th>July 1 2010</th>
@@ -1129,7 +1129,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sodium2</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>June 16 2011</th>
         <th>June 16 2011</th>
         <th>-</th>
@@ -1137,7 +1137,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sony Aquarium</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>July 28 2011</th>
@@ -1145,7 +1145,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sparkle in the Void of Space</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>December 3 2009</th>
@@ -1153,7 +1153,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Spunland</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 20 2013</th>
         <th>July 17 2013</th>
         <th>-</th>
@@ -1161,7 +1161,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sunset Lounge</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>April 24 2013</th>
         <th>April 24 2013</th>
         <th>-</th>
@@ -1169,7 +1169,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Taiwan Lounge - Middle Floor</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>-</th>
         <th>-</th>
         <th>February 4 2010</th>
@@ -1177,7 +1177,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Backstage Pass</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>January 28 2010</th>
         <th>April 29 2010</th>
         <th>-</th>
@@ -1185,7 +1185,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Casino</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>February 29 2012</th>
         <th>January 11 2012</th>
         <th>-</th>
@@ -1193,7 +1193,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Casino - Bingo Hall</th>
-        <th></th>
+        <th><img src=""/></td>
         <th>December 3 2012</th>
         <th>December 3 2012</th>
         <th>-</th>
