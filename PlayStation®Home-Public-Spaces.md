@@ -1471,7 +1471,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>x7 Nightclub</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/VIP_Lobby_2305_A445/large_T036.png"/></td>
         <th>-</th>
         <th>April 11 2012</th>
         <th>-</th>
@@ -1516,7 +1516,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Yetis Vs Hunters</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Yeti_Vs_Hunters_2_7F78_3368/large_T033.png"/></td>
         <th>January 25 2012</th>
         <th>January 25 2012</th>
         <th>-</th>
