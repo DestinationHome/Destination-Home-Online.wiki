@@ -545,7 +545,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hot Zone</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167269893-c626cfcf-b60a-4c07-b36d-b9d8d25dfa4d.PNG"/></td>
         <th>May 16 2012</th>
         <th>May 16 2012</th>
         <th>May 16 2012</th>
@@ -569,7 +569,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>iDOLM@STER: Live</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167269867-3addacd5-d3b9-400d-890c-00abcb6ec10b.PNG"/></td>
         <th>-</th>
         <th>-</th>
         <th>January 28 2010</th>
@@ -649,7 +649,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>LittleBigDerby</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167269852-ed72cc22-dd43-44a8-961b-843575f69159.PNG"/></td>
         <th>November 11 2010</th>
         <th>November 11 2010</th>
         <th>-</th>
@@ -1090,6 +1090,8 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     <tr>
         <th>Slap Happy Sam's Stage Show</th>
         <th><img src=""/></td>
+
+
         <th>-</th>
         <th>January 20 2011</th>
         <th>-</th>
