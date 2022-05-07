@@ -1090,8 +1090,6 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     <tr>
         <th>Slap Happy Sam's Stage Show</th>
         <th><img src=""/></td>
-
-
         <th>-</th>
         <th>January 20 2011</th>
         <th>-</th>
