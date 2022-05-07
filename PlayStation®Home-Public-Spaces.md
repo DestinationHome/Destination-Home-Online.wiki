@@ -497,7 +497,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hed Kandi Event Space</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167269974-1171e78b-2e9b-494c-bfe4-fdaafc82edf3.PNG"/></td>
         <th>November 30 2012</th>
         <th>-</th>
         <th>-</th>
@@ -1446,7 +1446,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Warhawk</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167270052-0d02f244-f7e4-465b-abbd-5d5708f809d3.png"/></td>
         <th>-</th>
         <th>February 26 2009</th>
         <th>-</th>
