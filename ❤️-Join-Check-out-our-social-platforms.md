@@ -1,4 +1,6 @@
-# This Wiki page details where our community can follow us to keep in tuned with the Destination Home Project. 
+# This Wiki page details where our community can follow us to keep in tune with the Destination Home Project. 
+
+
 
 [![name](https://discordapp.com/api/guilds/621722473695805450/widget.png?style=banner2&raw=true)](https://discord.gg/QguSBT3)
 
