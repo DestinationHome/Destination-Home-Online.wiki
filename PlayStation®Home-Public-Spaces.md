@@ -521,10 +521,10 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Home Square</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Home_Square/large_ja-JP_T383.png"/></td>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
-        <th>December 11 2008</th>
+        <th>December 11 2008 <img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Home_Square/large_ja-JP_T383.png"/</th>
         <th>December 11 2008</th>
     </tr>
     <tr>
@@ -561,7 +561,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hudson Theatre</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Hudson_Theatre_BBF_7960/large_T034.png"/></td>
         <th>September 2 2010</th>
         <th>September 9 2010</th>
         <th>-</th>
@@ -609,7 +609,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem Market</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEJ_Pachipara_E34D_28F9/large_T050.png"/></td>
         <th>-</th>
         <th>-</th>
         <th>February 25 2010</th>
@@ -617,7 +617,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem Square</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_IREM_Square_3B1B_28C3/large_T034.png"/></td>
         <th>June 3 2010</th>
         <th>January 14 2010</th>
         <th>February 26 2009</th>
@@ -633,7 +633,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Konami Penthouse</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod/live/Scenes/Konami_Space_1A13_E5ED/large_T041.png"/></td>
         <th>-</th>
         <th>November 25 2010</th>
         <th>-</th>
@@ -977,7 +977,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Red Bull Air Race</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_RedBull_AirRace_3D04_DF49/large_T032.png"/></td>
         <th>January 8 2009</th>
         <th>January 8 2009</th>
         <th>-</th>
@@ -985,7 +985,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Red Bull Beach</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Redbull_Flugtag_F33D_A3DE/large_T037.png"/></td>
         <th>November 26 2009</th>
         <th>November 26 2009</th>
         <th>-</th>
@@ -1025,7 +1025,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>S.I.N.'s Secret Base from Street Fighter IV</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Asia_CAPCOM_SF4_8A9C_F5BB/large_T032.png"/></td>
         <th>October 9 2009</th>
         <th>October 23 2009</th>
         <th>July 30 2009</th>
@@ -1041,7 +1041,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sangokushi Online</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEJ_KOEI_Musou_21E9_35E9/large_T033.png"/></td>
         <th>-</th>
         <th>-</th>
         <th>February 11 2010</th>
@@ -1049,7 +1049,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Seaside of Memories</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEE_IREM_Island_DE30_5834/large_T033.png"/></td>
         <th>August 26 2010</th>
         <th>March 4 2010</th>
         <th>August 13 2009</th>
@@ -1057,7 +1057,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Serenity Plaza</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/MiniBot_City_E7DE_512E/large_T035.png"/></td>
         <th>June 26 2013</th>
         <th>July 3 2013</th>
         <th>-</th>
@@ -1073,7 +1073,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Singstar Store</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEE_Singstar_Store_AAF4_834A/large_T031.png"/></td>
         <th>November 18 2010</th>
         <th>-</th>
         <th>-</th>
@@ -1081,7 +1081,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SIREN Lounge</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Siren2_E_64B_E390/large_T031.png"/></td>
         <th>April 1 2010</th>
         <th>May 7 2009</th>
         <th>December 11 2008</th>
@@ -1097,7 +1097,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SOCOM: Opposing Force</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/OPFOR_Space_7705_75F1/large_T032.png"/></td>
         <th>April 15 2010</th>
         <th>April 15 2010</th>
         <th>-</th>
@@ -1105,7 +1105,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SOCOM: Tactical Operations Center</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SOCOMTOC_0000_0000/large_T035.png"/></td>
         <th>July 2 2009</th>
         <th>June 18 2009</th>
         <th>August 27 2009</th>
@@ -1113,7 +1113,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sodium One</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod/live/Scenes/Sodium_SodiumOne_6831_16E6/large_T034.png"/></td>
         <th>December 17 2009</th>
         <th>December 17 2009</th>
         <th>July 1 2010</th>
@@ -1121,7 +1121,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sodium Training</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod/live/Scenes/Sodium_Demo_6C9B_2C7B/large_T035.png"/></td>
         <th>April 22 2010</th>
         <th>April 22 2010</th>
         <th>July 1 2010</th>
@@ -1129,7 +1129,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sodium2</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Sodium2_RTM_1476_98E4/large_T037.png"/></td>
         <th>June 16 2011</th>
         <th>June 16 2011</th>
         <th>-</th>
@@ -1185,7 +1185,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Casino</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/casino_lobby_a30e_e9d0/large_T037.png"/></td>
         <th>February 29 2012</th>
         <th>January 11 2012</th>
         <th>-</th>
@@ -1201,7 +1201,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
       <tr>
         <th>The Creator</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEE_LBP_Creator_3ED9_1D0C/large_T031.png"/></td>
         <th>May 13 2010</th>
         <th>May 13 2010</th>
         <th>May 13 2010</th>
@@ -1228,7 +1228,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Gamer's Lounge</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_HomeCafe_7898_7B5/large_T031.png"/></td>
         <th>-</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -1237,7 +1237,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Godfather 2</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Godfather_2_Casino_25F0_D814/large_T032.png"/></td>
         <th>-</th>
         <th>April 9 2009</th>
         <th>-</th>
@@ -1246,7 +1246,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Hub</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Home_Square/large_en-us_T379.png"/></td>
         <th>-</th>
         <th>November 3 2011</th>
         <th>-</th>
@@ -1255,7 +1255,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Hustle Kings Ball Dodge Challenge</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Hustle_Kings_Space_A769_E211/large_T033.png"/></td>
         <th>March 4 2010</th>
         <th>-</th>
         <th>-</th>
@@ -1264,7 +1264,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Midway</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_MMI_Midway_D11D_5547/large_T057.png"/></td>
         <th>July 1 2010</th>
         <th>July 1 2010</th>
         <th>April 14 2011</th>
@@ -1273,7 +1273,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Midway 2</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Midway2_68D9_45B4/large_T046.png"/></td>
         <th>December 9 2010</th>
         <th>December 9 2010</th>
         <th>April 14 2011</th>
@@ -1335,7 +1335,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
         <th></th>
     </tr>
     <tr>
-        <th>The 'Spirit of Ibiza' from Pache/VidZone</th>
+        <th>The 'Spirit of Ibiza' from Pacha/VidZone</th>
         <th><img src=""/></td>
         <th>August 8 2012</th>
         <th>-</th>
@@ -1345,7 +1345,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Toro Lounge</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/J_SCEJ_Toro_Lounge_0_47BF_CF6D/large_T035.png"/></td>
         <th>-</th>
         <th>-</th>
         <th>April 22 2010</th>
@@ -1354,7 +1354,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>UFC Octagon</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/UFC_Octagon_BAC8_4C1A/large_T038.png"/></td>
         <th>July 14 2011</th>
         <th>July 14 2011</th>
         <th>-</th>
