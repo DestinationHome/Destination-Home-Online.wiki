@@ -23,7 +23,7 @@
 
 - **1.6.** While accessing the Destination Home Online servers, refrain from cheating, or utilizing any bugs, vulnerabilities, or glitches that can harm individuals or our actual network infrastructure. 
 
-- **1.7** Do not participate/engage in the following activities:
+- **1.7.** Do not participate/engage in the following activities:
 
   - Acts of violence or self-harm.
   - Promote illegal activity.
