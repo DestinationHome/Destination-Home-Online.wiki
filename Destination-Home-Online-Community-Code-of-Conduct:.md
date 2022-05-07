@@ -15,15 +15,15 @@
 
 - **1.2.** While accessing the Destination Home Online servers, do not reveal any *PII* (Personally Identifiable Information) e.g., email addresses, IP/MAC addresses, phone numbers, or home addresses. 
 
-- **1.3** Users who attempt to disrupt the normal flow of chat/gameplay will be formally reprimanded.
+- **1.3.** Users who attempt to disrupt the normal flow of chat/gameplay will be formally reprimanded.
 
-- **1.4** Do not abuse/threaten the Destination Home Development/Moderation team. 
+- **1.4.** Do not abuse/threaten the Destination Home Development/Moderation team. 
 
-- **1.4** Do not abuse/threaten the Destination Home Development/Moderation team. 
+- **1.5.** Do not abuse/threaten the Destination Home Development/Moderation team. 
 
-- **1.5** While accessing the Destination Home Online servers, refrain from cheating, or utilizing any bugs, vulnerabilities, or glitches that can harm individuals or our actual network infrastructure. 
+- **1.6.** While accessing the Destination Home Online servers, refrain from cheating, or utilizing any bugs, vulnerabilities, or glitches that can harm individuals or our actual network infrastructure. 
 
-- **1.6** Do not participate/engage in the following activities:
+- **1.7** Do not participate/engage in the following activities:
 
   - Acts of violence or self-harm.
   - Promote illegal activity.
