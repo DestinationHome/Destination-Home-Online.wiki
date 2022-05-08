@@ -1145,7 +1145,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sparkle in the Void of Space</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167283216-a50cdd27-b7c5-4f6f-909d-82bcab30e7aa.png"/></th>
         <th>-</th>
         <th>-</th>
         <th>December 3 2009</th>
