@@ -385,7 +385,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>F.U.B.A.R</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167277454-323332ce-1402-4eef-a95d-bb93fbd8ec29.PNG"/></th>
         <th>October 31 2012</th>
         <th>October 17 2012</th>
         <th>-</th>
@@ -393,7 +393,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Far Cry 2: Reuben's Office</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167277532-ef0c9622-502a-4599-85cf-978930092536.png"/></th>
         <th>January 22 2009</th>
         <th>December 11 2008</th>
         <th>-</th>
@@ -705,7 +705,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mao's Room</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167277253-3e655f7d-571b-4975-bc77-c9657221326e.PNG"/></th>
         <th>-</th>
         <th>June 10 2010</th>
         <th>April 23 2009</th>
@@ -809,7 +809,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Nobunaga's Ambition Online</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167277339-a7bfbcd0-d72f-406e-98f6-1d81a31c99f5.PNG"/></th>
         <th>-</th>
         <th>-</th>
         <th>December 16 2010</th>
