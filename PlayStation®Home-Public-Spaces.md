@@ -593,7 +593,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irem Dokisui Lounge - Japanese School</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167279569-96fa5ead-b79d-4a3d-8e55-0006014cc671.jpg"/></th
         <th>-</th>
         <th>-</th>
         <th>May 30 2011</th>
@@ -873,7 +873,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Pier Park</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Casual_District_7831_9753/large_T059.png"/></th>
         <th>November 3 2011</th>
         <th>November 3 2011</th>
         <th>-</th>
@@ -1137,7 +1137,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sony Aquarium</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167280331-2c348ff9-a3de-416b-b0a7-75bf2c89c877.png"/></th>
         <th>-</th>
         <th>-</th>
         <th>July 28 2011</th>
@@ -1153,7 +1153,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Spunland</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Spunland_A485_606E/large_T052.png"/></th>
         <th>February 20 2013</th>
         <th>July 17 2013</th>
         <th>-</th>
@@ -1161,7 +1161,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sunset Lounge</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Sunset_Lounge_EBEF_AD7C/large_T041.png"/></th>
         <th>April 24 2013</th>
         <th>April 24 2013</th>
         <th>-</th>
@@ -1282,7 +1282,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Midway 3</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Midway_3_C664_E87B/large_T039.png"/></th>
         <th>May 16 2012</th>
         <th>May 16 2012</th>
         <th>May 16 2012</th>
@@ -1309,7 +1309,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Playground</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Playground_CC0D_AEA4/large_T035.png"/></th>
         <th>June 17 2010</th>
         <th>June 17 2010</th>
         <th>-</th>
@@ -1489,7 +1489,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Xi: Alumni Hub</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Xi_PostHub_final/large_T036.png"/></th>
         <th>July 2 2009</th>
         <th>July 2 2009</th>
         <th>-</th>
