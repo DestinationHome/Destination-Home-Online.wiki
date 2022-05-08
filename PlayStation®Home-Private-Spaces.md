@@ -52,7 +52,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Andy’s Room</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167309145-8986cdea-45c0-412d-a0fb-bf4bcf9a95b9.png"/></td>
         <th>July 15 2010</th>
         <th>June 24 2010</th>
         <th>-</th>
@@ -132,7 +132,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Avalon Keep</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Avalon_Apt_C12_6EAC/large_T038.png"/></td>
         <th>August 15 2012</th>
         <th>August 15 2012</th>
         <th>-</th>
@@ -140,7 +140,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Batcave</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Batman_Outpost_Apt_F6F1_D038/large_T034.png"/></td>
         <th>August 28 2009</th>
         <th>August 25 2009</th>
         <th>January 14 2010</th>
@@ -148,7 +148,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Blaster's Paradise - Sodium Personal Space</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SodiumBlastersBayApt_B991_7F76/large_T031.png"/></td>
         <th>April 21 2011</th>
         <th>April 21 2011</th>
         <th>-</th>
@@ -156,7 +156,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Blueprint:Home</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Blueprint_Apt_AAA9_892A/large_T042.png"/></td>
         <th>August 1 2012</th>
         <th>August 1 2012</th>
         <th>August 8 2012</th>
@@ -164,7 +164,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Bonk's Room</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Hudson_Bonkroom_6D7F_6B7D/large_T031.png"/></td>
         <th>-</th>
         <th>July 14 2011</th>
         <th>March 3 2011</th>
@@ -172,7 +172,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Bramblenook Farm</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Bramble_Nook_Apt_BB4B_1E68/large_T036.png"/></td>
         <th>February 27 2013</th>
         <th>February 27 2013</th>
         <th>-</th>
