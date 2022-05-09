@@ -395,16 +395,8 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
         <th>-</th>
     </tr>
     <tr>
-        <th>Espace tropical</th>
-        <th><img src=""/></td>
-        <th>-</th>
-        <th>March 18 2010</th>
-        <th>-</th>
-        <th>-</th>
-    </tr>
-    <tr>
         <th>F.U.B.A.R. Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/FUBAR_Apartment_3332_305E/large_T039.png"/></td>
         <th>October 31 2012</th>
         <th>October 17 2012</th>
         <th>-</th>
@@ -412,7 +404,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>French Chateau</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/French_Chateau_Apt_C7BB_B11B/large_T035.png"/></td>
         <th>June 26 2013</th>
         <th>February 29 2012</th>
         <th>-</th>
@@ -1133,7 +1125,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Lost Dam Hideout</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Villain_Cave_Hideout_32DF_A02C/large_T035.png"/></td>
         <th>October 22 2009</th>
         <th>November 18 2010</th>
         <th>-</th>
@@ -1141,7 +1133,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Mansion - First Floor</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/MansionFirstFloor_FAC3_2B8F/large_T043.png"/></td>
         <th>April 11 2012</th>
         <th>January 6 2011</th>
         <th>-</th>
@@ -1149,7 +1141,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Mansion - Garage</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/MansionGarage_60C_A5D4/large_T039.png"/></td>
         <th>-</th>
         <th>June 3 2011</th>
         <th>-</th>
@@ -1157,7 +1149,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Mansion - Infinity Pool</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/MansionBackyard_603E_C20A/large_T042.png"/></td>
         <th>April 25 2012</th>
         <th>February 10 2012</th>
         <th>-</th>
@@ -1197,7 +1189,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Prairie Ranch</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Prairie_Ranch_Apt_2BF1_6204/large_T035.png"/></td>
         <th>-</th>
         <th>August 7 2013</th>
         <th>-</th>
@@ -1248,6 +1240,14 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
         <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Tron_Apartment_C390_9B8C/large_T032.png"/></td>
         <th>December 9 2010</th>
         <th>December 9 2010</th>
+        <th>-</th>
+        <th>-</th>
+    </tr>
+    <tr>
+        <th>Tropical Escape</th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Fiji_Island_Apt_97B8_806E/large_T032.png"/></td>
+        <th>-</th>
+        <th>March 18 2010</th>
         <th>-</th>
         <th>-</th>
     </tr>
