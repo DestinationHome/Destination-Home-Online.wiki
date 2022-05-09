@@ -7,6 +7,9 @@
     <a href="https://twitter.com/intent/follow?screen_name=shields_io">
         <img src="https://img.shields.io/twitter/follow/DestinPsHome?style=social&logo=twitter"
             alt="Follow us on Twitter"></a>
+       <a href="https://www.twitch.tv/playstationhome/videos">
+        <img src="https://img.shields.io/badge/Follow%20us%20on-Twitch-8048fa"
+            alt="Follow us on Twitch"></a>
 </p>
 
 ★ | Welcome to the official guide on how users can re-experience [PlayStation®Home](https://en.wikipedia.org/wiki/PlayStation_Home) online on the original PS3 &amp; [RPCS3](https://rpcs3.net/). To stay up to date on the project please follow our Discussions page on our [Github](https://github.com/DestinationHome/Destination-Home-Online/discussions), as our Community Manager will post the latest news in regards to new Home updates.
