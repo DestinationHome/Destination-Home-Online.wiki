@@ -204,7 +204,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Chamber Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Chamber_2893_88EA/large_T001.png"/></td>
         <th>-</th>
         <th>May 14 2009</th>
         <th>-</th>
@@ -219,7 +219,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
         <th>November 13 2013</th>
     </tr>
     <tr>
-        <th>"City of Flowers Penthouse ""Wonders of the World"""</th>
+        <th>"City of Flowers Penthouse "Wonders of the World"</th>
         <th><img src=""/></td>
         <th>February 6 2013</th>
         <th>February 6 2013</th>
@@ -300,7 +300,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Demonic Cutterridge Estate</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/DemonicCutteridgeApt_1DD6_3D40/large_T031.png"/></td>
         <th>October 17 2012</th>
         <th>October 17 2012</th>
         <th>-</th>
@@ -364,7 +364,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Drop Science Subway</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Subway_Apt_2A86_AD95/large_T033.png"/></td>
         <th>September 18 2013</th>
         <th>September 4 2013</th>
         <th>September 18 2013</th>
@@ -388,7 +388,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Emo's Garage Loft</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Emo_Ray_Garage_3F5D_3241/large_T038.png"/></td>
         <th>November 28 2012</th>
         <th>November 28 2012</th>
         <th>-</th>
@@ -412,7 +412,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Frozen Peak Palace</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Frozen_Peak_Palace_ADA7_634D/large_T036.png"/></td>
         <th>July 24 2013</th>
         <th>-</th>
         <th>-</th>
@@ -444,7 +444,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Gnome Curling Secret Garden</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Gnome_Curling_Apt_E9C0_639F/large_T033.png"/></td>
         <th>November 3 2011</th>
         <th>December 22 2011</th>
         <th>-</th>
@@ -460,7 +460,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Gothic Manor</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Gothic_Manor_320E_4A85/large_T039.png"/></td>
         <th>August 7 2013</th>
         <th>January 18 2012</th>
         <th>-</th>
@@ -488,14 +488,6 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
         <th>September 22 2011</th>
         <th>September 22 2011</th>
         <th>July 14 2011</th>
-        <th>-</th>
-    </tr>
-    <tr>
-        <th>Guitar Hero: Backstage</th>
-        <th><img src=""/></td>
-        <th>-</th>
-        <th>March 26 2009</th>
-        <th>-</th>
         <th>-</th>
     </tr>
     <tr>
