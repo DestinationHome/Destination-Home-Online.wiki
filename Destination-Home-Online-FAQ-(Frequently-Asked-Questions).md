@@ -1,4 +1,4 @@
-# Due to the influx of people joining our server, I've decided to compile a set of FAQs. Hopefully, this (FAQ) post will answer most of your inquiries about this project.
+# Due to the influx of people joining our [Discord Server](https://www.youtube.com/channel/UCQhwhFevEgsRqMTHof7FwPQ), I've decided to compile a set of FAQs. Hopefully, this (FAQ) post will answer most of your inquiries about this project.
 
 ![PlayStation_Home_6](https://user-images.githubusercontent.com/67494727/166856290-2d1f7939-a445-4c4f-aceb-589631fb1918.png)
  
