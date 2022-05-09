@@ -9,7 +9,7 @@
 ★ | This section will outline our set regulations as we expect our player base to behave in a courteous on our Destination Home servers. The Destination Home Online Community Code of Conduct document helps establish a safe & compendious environment. Down below here are the following subsections to our established directives.
 :---: | :---
 
-- **1.0.** While accessing the Destination Home Online servers, do not bully, harass, troll, or threaten individuals.
+- **1.0.** While accessing the Destination Home Online servers, do not bully, harass, troll, or threaten individuals. As a user accessing our servers at all times you must act in a lawful manner & respect other users. The Destination Home Team is not responsible for the overall behavior of other entities/individuals but please report any situations to our Community Moderators to handle inappropriate behavior on our servers. 
 
 - **1.1.** Promoting/initiating hate groups or promoting hate speech, will not be tolerated and may result in a suspension or a permanent ban from our services. 
 
@@ -27,9 +27,8 @@
   - Promote illegal activity.
   - Terrorism.
 
+- **1.7.** Do not ask for things such as assets, development tools, or server-related technologies as this project is **closed-source**. 
 
+- **1.8.** No user impersonation both for our online services & Discord Server.
 
-
-
-
-
+- **1.9.** In order to ensure a safe environment for our servers, we reserve the right to monitor individuals' online activity throughout PlayStation®Home environments e.g., Public Spaces, Clubhouse, and Private Spaces.
