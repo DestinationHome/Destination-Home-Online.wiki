@@ -11,7 +11,7 @@
 
 # Will I need an RPCN account? Details if users will need an RPCN account for PlayStation®Home.
 
-📶| When an RPCS3 is released, users will need to set up an [RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay) account.
+📶| When an RPCS3 custom client is released, users will need to set up an [RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay) account.
 :---: | :---
 
 # Will trophies work for PlayStation Home? | Details on the current status of trophy support for PlayStation®Home.
