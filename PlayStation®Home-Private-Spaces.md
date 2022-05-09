@@ -340,7 +340,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Doctor Who Tardis</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Tardis_Apt_3C3B_4847/large_T035.png"/></td>
         <th>March 27 2013</th>
         <th>March 27 2013</th>
         <th>-</th>
@@ -348,7 +348,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Dolphy Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_HUDSON_Dolphy_E5D9_800/large_T032.png"/></td>
         <th>September 2 2010</th>
         <th>September 9 2010</th>
         <th>July 15 2010</th>
@@ -356,7 +356,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Dream Hideaway</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Dream_Hideaway_Apt_577C_70EE/large_T031.png"/></td>
         <th>February 13 2013</th>
         <th>February 13 2013</th>
         <th>-</th>
@@ -380,7 +380,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Eden – Primarch’s Vigilarium</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEJ_Eden_VIPBox_1_FC8A_EC98/large_T038.png"/></td>
         <th>March 11 2010</th>
         <th>March 11 2010</th>
         <th>December 17 2009</th>
@@ -444,7 +444,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Ghostbusters Firehouse: On Location</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/StageSet_Ghostbuster_5792_A6E3/large_T034.png"/></td>
         <th>April 15 2010</th>
         <th>June 18 2009</th>
         <th>-</th>
@@ -468,7 +468,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Go Fish!</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Go_Fish_Apt_C299_3B69/large_T033.png"/></td>
         <th>February 1 2012</th>
         <th>January 25 2012</th>
         <th>-</th>
@@ -516,7 +516,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Harbour Studio</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/PackagedScenes/basic_apartment_large.png"/></td>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -543,14 +543,6 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
         <th><img src=""/></td>
         <th>June 12 2013</th>
         <th>June 5 2013</th>
-        <th>-</th>
-        <th>-</th>
-    </tr>
-    <tr>
-        <th>Home Tycoon</th>
-        <th></th>
-        <th>October 3 2012</th>
-        <th>October 3 2012</th>
         <th>-</th>
         <th>-</th>
     </tr>
@@ -949,7 +941,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Red Bull House of Skate</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Red_Bull_Apartment_780E_57F8/large_T033.png"/></td>
         <th>January 5 2012</th>
         <th>January 5 2012</th>
         <th>-</th>
@@ -1069,7 +1061,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SVER Barracks</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_MAG_SVER_Apt_C625_B4C3/large_T036.png"/></td>
         <th>August 19 2010</th>
         <th>January 26 2010</th>
         <th>-</th>
@@ -1189,7 +1181,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Nightclub: Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Nightclub_Apt_5FB7_554D/large_T032.png"/></td>
         <th>September 4 2013</th>
         <th>September 4 2013</th>
         <th>September 4 2013</th>
@@ -1197,7 +1189,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Nightmare Yacht</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Nightmare_Yacht_Apt_F6E5_C85E/large_T034.png"/></td>
         <th>October 9 2013</th>
         <th>October 2 2013</th>
         <th>-</th>
@@ -1205,7 +1197,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Painted Bare Studio</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Painted_Bare_Apt_87E_7A33/large_T032.png"/></td>
         <th>November 13 2013</th>
         <th>November 13 2013</th>
         <th>-</th>
@@ -1221,7 +1213,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Space Station</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SpaceStationApt_63AA_7159/large_T033.png"/></td>
         <th>September 5 2012</th>
         <th>September 5 2012</th>
         <th>-</th>
@@ -1229,7 +1221,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Sports Bar</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/VEEMEE_SportsPub_Apt_207E_18D8/large_T035.png"/></td>
         <th>July 31 2013</th>
         <th>July 31 2013</th>
         <th>-</th>
@@ -1237,23 +1229,15 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Spunland Cottage</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Spunland_Playroom_C028_895A/large_T038.png"/></td>
         <th>April 10 2013</th>
         <th>-</th>
         <th>-</th>
         <th>-</th>
     </tr>
     <tr>
-        <th>The Studio</th>
-        <th><img src=""/></td>
-        <th>April 14 2011</th>
-        <th>-</th>
-        <th>-</th>
-        <th>-</th>
-    </tr>
-    <tr>
         <th>Toro Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/J_SCEJ_Toro_Personal_B176_4996/large_T032.png"/></td>
         <th>-</th>
         <th>-</th>
         <th>April 22 2010</th>
@@ -1261,7 +1245,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Tree House Personal Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEE_Treehouse_Apt_DB9D_4367/large_T034.png"/></td>
         <th>December 10 2009</th>
         <th>-</th>
         <th>-</th>
@@ -1269,7 +1253,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Tron Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Tron_Apartment_C390_9B8C/large_T032.png"/></td>
         <th>December 9 2010</th>
         <th>December 9 2010</th>
         <th>-</th>
@@ -1277,7 +1261,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Tuscan Villa Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167383510-e248630a-e719-4658-94f7-5b246820734a.png"/></td>
         <th>October 16 2013</th>
         <th>August 30 2012</th>
         <th>-</th>
@@ -1285,7 +1269,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Tycoon Penthouse</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Tycoon_Penthouse_956_C698/large_T032.png"/></td>
         <th>October 6 2011</th>
         <th>September 15 2011</th>
         <th>-</th>
@@ -1293,7 +1277,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>UFC Personal Space</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/UFC_Apartment_A376_DDFF/large_T035.png"/></td>
         <th>July 14 2011</th>
         <th>July 14 2011</th>
         <th>-</th>
@@ -1309,7 +1293,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Underwater Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/UnderwaterApt_237_E5BF/large_T034.png"/></td>
         <th>June 30 2011</th>
         <th>-</th>
         <th>-</th>
@@ -1317,7 +1301,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Valor Barracks</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_MAG_Valor_Apt_1421_97D0/large_T032.png"/></td>
         <th>August 19 2010</th>
         <th>August 12 2010</th>
         <th>-</th>
@@ -1325,7 +1309,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>VEEMEE's 50's Diner</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/50s_Diner_Apt_FED2_B1BC/large_T036.png"/></td>
         <th>July 24 2013</th>
         <th>July 24 2013</th>
         <th>-</th>
@@ -1333,7 +1317,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Villain's Lair</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Villains_Lair_6070_E6AE/large_T032.png"/></td>
         <th>-</th>
         <th>February 4 2010</th>
         <th>-</th>
@@ -1341,7 +1325,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Virtua Tennis 4 - Baseline Battle</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Virtua_Tennis_4_Apt_9D88_A2D0/large_T031.png"/></td>
         <th>July 14 2011</th>
         <th>-</th>
         <th>-</th>
@@ -1349,7 +1333,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Visari Throne Room</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/KZ2_ThroneRoom_55A7_DE1C/large_T039.png"/></td>
         <th>June 5 2009</th>
         <th>August 27 2009</th>
         <th>-</th>
@@ -1357,7 +1341,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Warhawk Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Warhawk_Apartment_373A_59D/large_T032.png"/></td>
         <th>March 18 2010</th>
         <th>February 11 2010</th>
         <th>-</th>
@@ -1365,7 +1349,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Waterfall Terrace</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Waterfall_Space_E4DE_470/large_T034.png"/></td>
         <th>-</th>
         <th>January 7 2010</th>
         <th>-</th>
@@ -1373,7 +1357,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Whimsy Hollow</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Whimsy_Hollow_Apt_FF9C_F90B/large_T032.png"/></td>
         <th>August 21 2013</th>
         <th>August 21 2013</th>
         <th>-</th>
@@ -1381,7 +1365,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Wild West Saloon</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Old_West_Saloon_Apt_DDC7_E926/large_T037.png"/></td>
         <th>April 18 2012</th>
         <th>March 14 2012</th>
         <th>-</th>
@@ -1389,21 +1373,21 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Winter Vacation Villa</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Tuscan_Villa_Lobby_266E_2581/large_T031.png"/></td>
         <th>December 1 2011</th>
         <th>September 1 2011</th>
         <th>-</th>
     </tr>
     <tr>
         <th>Winter Wonderland Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Winter_Wonder_Apt_E0A4_C84/large_T032.png"/></td>
         <th>December 19 2012</th>
         <th>-</th>
         <th>-</th>
     </tr>
     <tr>
         <th>Wizard's Den</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Wizard_Lair_8C50_259A/large_T037.png"/></td>
         <th>-</th>
         <th>January 14 2010</th>
         <th>-</th>
@@ -1411,7 +1395,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Xi Party Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Xi_Apartment_final/large_T034.png"/></td>
         <th>December 23 2010</th>
         <th>December 23 2010</th>
         <th>-</th>
@@ -1419,7 +1403,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Xi:Continuum - Vertigo Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Xi2_Axiom_Apt_8638_8203/large_T039.png"/></td>
         <th>December 12 2012</th>
         <th>December 12 2012</th>
         <th>December 12 2012</th>
@@ -1427,7 +1411,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Yacht: Santorini</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Santorini_Apt_306B_AF8F/large_T032.png"/></td>
         <th>-</th>
         <th>March 4 2010</th>
         <th>-</th>
@@ -1435,7 +1419,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Zombie DeadQuarters</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Zombie_Apt_992C_2A3A/large_T035.png"/></td>
         <th>-</th>
         <th>October 15 2009</th>
         <th>-</th>
