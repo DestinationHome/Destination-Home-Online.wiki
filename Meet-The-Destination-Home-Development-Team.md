@@ -4,3 +4,19 @@
 
 <h1 align="center">Development Team 🛡️</h1>  
 
+<table class="center">
+  <tr>
+   <td align="center"><a href="https://twitter.com/NagatoRevenge/"><img src="https://user-images.githubusercontent.com/67494727/167346455-b7178b5f-a36b-4875-8325-1a8c5030f409.png" width="100px;" alt="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive"/><br /><sub><b>Nagato</b></sub></a><br /><a href="" title="Content Server Developer">🖧</a> <a href="https://www.youtube.com/c/ProjectDestinationHomeRevival/videos" title="Video Editor">🎥</a></td>
+   <td align="center"><a href="https://twitter.com/destinpshome?lang=en"><img src="https://user-images.githubusercontent.com/67494727/167352522-25f643e9-5e49-4788-88cb-d7ce23862a2d.jpg" width="100px;" alt=""/><br /><sub><b>Dedsec</b></sub></a><br /><a href="https://github.com/DestinationHome" title="_Backend Dev_">🌐</a>
+</td>
+     <td align="center"><a href="https://twitter.com/destinpshome?lang=en"><img src="https://user-images.githubusercontent.com/67494727/167366376-46953e25-73a4-4a23-b22c-31ed6fe84d61.JPG" width="100px;" alt=""/><br /><sub><b>Knight</b></sub></a><br /><a href="https://github.com/DestinationHome" title="Client Reverse Engineer & Programmer">🛠</a></td>
+     <td align="center"><a href="https://twitter.com/destinpshome?lang=en"><img src="https://user-images.githubusercontent.com/67494727/167364379-db8f7122-bd9b-43fe-8eeb-3e304f50ec01.jpg" width="100px;" alt=""/><br /><sub><b>Gaz</b></sub></a><br /><a href="https://github.com/DestinationHome" title="Tools & Modifications Dev">🧰</a></td>
+     <td align="center"><a href="https://twitter.com/destinpshome?lang=en"><img src="https://avatars2.githubusercontent.com/u/10247?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Figment</b></sub></a><br /><a href="https://github.com/DestinationHome" title="Community Manager & Outreach">🧑‍💻</a></td>
+     <td align="center"><a href="https://twitter.com/destinpshome?lang=en"><img src="https://user-images.githubusercontent.com/67494727/167364426-7d1667a0-1897-45f5-8b71-f9432d5a28e7.jpg" width="100px;" alt=""/><br /><sub><b>Megalia</b></sub></a><br /><a href="https://github.com/DestinationHome" title="PSOne Developer">👨‍💻</a></td>
+     <td align="center"><a href="https://twitter.com/destinpshome?lang=en"><img src="https://user-images.githubusercontent.com/67494727/167363969-4c177445-c88f-4075-b68e-17fd8a62a04f.png" width="100px;" alt=""/><br /><sub><b>PS Online Network Emulated Development Team</b></sub></a><br /><a href="https://github.com/DestinationHome" title="PS Online Network Emulated Development Team">💻</a></td>
+</table>
+
+
+
+
+
