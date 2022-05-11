@@ -765,7 +765,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mystic Arcade</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Mystic_Arcade_849C_6413/large_T032.png"/></td>
         <th>-</th>
         <th>May 23 2013</th>
         <th>-</th>
@@ -773,7 +773,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Nebula Air Ship</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Nebula_Airship_E25C_10AD/large_T034.png"/></td>
         <th>-</th>
         <th>January 11 2012</th>
         <th>-</th>
@@ -781,7 +781,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Neptune Suite</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/NeptuneSuite2_E71D_F6CC/large_T038.png"/></td>
         <th>April 15 2010</th>
         <th>October 1 2009</th>
         <th>-</th>
@@ -797,7 +797,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Novus Prime Officer's Quarters</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Novus_Prime_Apt_8645_E53C/large_T042.png"/></td>
         <th>March 31 2011</th>
         <th>March 31 2011</th>
         <th>-</th>
@@ -813,7 +813,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Oscar's Lobster Mania</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Lobster_Mania_Apt_3E58_5697/large_T031.png"/></td>
         <th>-</th>
         <th>February 1 2012</th>
         <th>-</th>
@@ -821,7 +821,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Paris Clock Tower Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Paris_Apt_D13_FDED/large_T040.png"/></td>
         <th>April 14 2011</th>
         <th>January 21 2010</th>
         <th>-</th>
@@ -829,7 +829,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Peakvox Ninja - Moonlight Space Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Peakvox_Ninja_Apt_3D2C_105B/large_T036.png"/></td>
         <th>-</th>
         <th>January 9 2013</th>
         <th>September 19 2012</th>
@@ -837,7 +837,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Pharaoh's Tomb</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Pharoahs_Apt_2138_40E7/large_T036.png"/></td>
         <th>November 24 2011</th>
         <th>March 25 2010</th>
         <th>-</th>
@@ -845,7 +845,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Pirate Galleon Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/PirateApartment2_99C2_C70B/large_T048.png"/></td>
         <th>October 23 2009</th>
         <th>November 12 2009</th>
         <th>October 28 2010</th>
@@ -853,7 +853,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Planetland</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Planet_Apt_394E_F095/large_T031.png"/></td>
         <th>-</th>
         <th>February 18 2010</th>
         <th>-</th>
@@ -877,7 +877,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Post Apocalypse Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Post_Apocalypse_F7F2_F6FA/large_T032.png"/></td>
         <th>-</th>
         <th>August 27 2009</th>
         <th>-</th>
@@ -885,7 +885,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Prehistoric Valley Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Prehistoric_Canyon_CE35_532A/large_T031.png"/></td>
         <th>October 16 2013</th>
         <th>October 16 2013</th>
         <th>-</th>
@@ -893,7 +893,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Rapture Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/RaptureMetroApt_5A27_B379/large_T031.png"/></td>
         <th>June 3 2010</th>
         <th>June 3 2010</th>
         <th>-</th>
@@ -909,7 +909,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Raven Barracks</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_MAG_Raven_Apt_136F_AB80/large_T033.png"/></td>
         <th>August 19 2010</th>
         <th>July 29 2010</th>
         <th>-</th>
@@ -925,7 +925,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Rooftop Terrace - Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/City_Rooftop_Apt_FF2F_D44A/large_T032.png"/></td>
         <th>November 27 2013</th>
         <th>November 20 2013</th>
         <th>-</th>
