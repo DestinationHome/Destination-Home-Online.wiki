@@ -489,7 +489,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Halloween Home Square 2012</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Halloween_Archive_93EA_A96B/large_T032.png"/></th>
         <th>October 25 2012</th>
         <th>October 25 2012</th>
         <th>-</th>
@@ -529,7 +529,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Home Theatre</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCE_Cinema/EU_Cinema_large_T002.png"/></th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -642,7 +642,7 @@ tr>
     </tr>
     <tr>
         <th>Liar Game</th>
-        <th><img src=""/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167769686-ca425c85-0f9b-43fb-8656-b6c242936c72.png"/></th>
         <th>-</th>
         <th>-</th>
         <th>February 11 2010</th>
@@ -1319,7 +1319,7 @@ tr>
     </tr>
     <tr>
         <th>The Prairie</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Prairie_F15F_8129/large_T034.png"/></th>
         <th>January 16 2013</th>
         <th>January 16 2013</th>
         <th>-</th>
@@ -1328,7 +1328,7 @@ tr>
     </tr>
     <tr>
         <th>The SingStar Rooms</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SingStar_Main/large_T048.png"/></th>
         <th>September 24 2009</th>
         <th>September 24 2009</th>
         <th>-</th>
@@ -1364,7 +1364,7 @@ tr>
     </tr>
     <tr>
         <th>Uncharted 2 Nepalese Village</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Uncharted2_Space_952F_A6C5/large_T036.png"/></th>
         <th>October 23 2009</th>
         <th>October 23 2009</th>
         <th>-</th>
@@ -1373,7 +1373,7 @@ tr>
     </tr>
     <tr>
         <th>Uncharted 3: Fortune Hunter</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Uncharted_3_24E4_875D/large_T038.png"/></th>
         <th>October 13 2011</th>
         <th>October 13 2011</th>
         <th>October 13 2011</th>
@@ -1391,7 +1391,7 @@ tr>
     </tr>
     <tr>
         <th>Uncharted: Archives</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Uncharted/large_T001.png"/></th>
         <th>November 5 2009</th>
         <th>October 11 2008</th>
         <th>-</th>
@@ -1400,7 +1400,7 @@ tr>
     </tr>
     <tr>
         <th>Uncharted: Artifact Room</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Uncharted_TheArtifactRoom/large_T036.png"/></th>
         <th>November 5 2009</th>
         <th>October 11 2008</th>
         <th>-</th>
@@ -1409,7 +1409,7 @@ tr>
     </tr>
     <tr>
         <th>Uncharted: Smuggler's Den</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Uncharted_SmugDen/large_T039.png"/></th>
         <th>November 5 2009</th>
         <th>October 11 2008</th>
         <th>-</th>
@@ -1418,7 +1418,7 @@ tr>
     </tr>
     <tr>
         <th>Uncharted: Sully's Bar</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/Uncharted_TheBar/large_T039.png"/></th>
         <th>November 5 2009</th>
         <th>October 11 2008</th>
         <th>-</th>
@@ -1463,7 +1463,7 @@ tr>
     </tr>
     <tr>
         <th>Winter Island</th>
-        <th><img src=""/></th>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod/live/Scenes/SCEA_Winter_2012_96_FFF2/large_T033.png"/></th>
         <th>December 19 2012</th>
         <th>December 19 2012</th>
         <th>-</th>
