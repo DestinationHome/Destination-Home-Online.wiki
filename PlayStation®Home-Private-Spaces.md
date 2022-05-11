@@ -500,7 +500,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hillside Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Hillside_House_Apt_8605_C148/large_T032.png"/></td>
         <th>-</th>
         <th>March 7 2012</th>
         <th>-</th>
@@ -508,7 +508,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Hollywood Hills House</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Hollywood_Hills_Club_C8A5_505B/large_T034.png"/></td>
         <th>-</th>
         <th>November 4 2010</th>
         <th>-</th>
@@ -524,7 +524,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Infinite Oasis Ranch Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/LKWD_Life_Lake_Oasis_DA4D_1213/large_T031.png"/></td>
         <th>August 28 2013</th>
         <th>-</th>
         <th>-</th>
@@ -532,7 +532,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Irish Pub</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Irish_Pub_93E4_6D1D/large_T033.png"/></td>
         <th>March 13 2013</th>
         <th>March 13 2013</th>
         <th>-</th>
@@ -540,7 +540,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Island Bungalow Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Island_Bungalow_Apt_FFDF_6F3/large_T034.png"/></td>
         <th>-</th>
         <th>April 18 2012</th>
         <th>-</th>
@@ -564,7 +564,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Killer Plants from Outer Space!</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Killer_Plants_Space_9144_BA21/large_T034.png"/></td>
         <th>May 8 2013</th>
         <th>May 8 2013</th>
         <th>-</th>
@@ -580,7 +580,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Lakeside Log Cabin</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Lakeside_Log_Cabin_B1F_6131/large.png"/></td>
         <th>May 7 2009</th>
         <th>May 7 2009</th>
         <th>May 7 2009</th>
@@ -588,7 +588,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>LittleBigPlanet™ Pod Penthouse</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEE_LBP_Apt_A3B6_544E/large_T032.png"/></td>
         <th>May 13 2010</th>
         <th>May 13 2010</th>
         <th>May 13 2010</th>
@@ -669,7 +669,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mahjong Apartment</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Mahjong_Local_6C03_8C6F/large_T036.png"/></td>
         <th>January 18 2012</th>
         <th>-</th>
         <th>-</th>
@@ -741,7 +741,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Mount Olympus</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Mount_Olympus_Apt_1D87_7D4D/large_T036.png"/></td>
         <th>-</th>
         <th>February 22 2012</th>
         <th>-</th>
@@ -933,7 +933,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Santorini Greece</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SCEA_Santorini_Apt_306B_AF8F/large_T032.png"/></td>
         <th>-</th>
         <th>March 4 2010</th>
         <th>-</th>
@@ -981,7 +981,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SFRGBT!! Tropical Island</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SFRGBT_Apt_SCEAsia_1F84_747/large_T033.png"/></td>
         <th>October 7 2010</th>
         <th>-</th>
         <th>-</th>
@@ -1005,7 +1005,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sodium Blimp</th>
-        <th><img src=""/></td>
+        <th><img src="https://github.com/NagatoDEV/PlayStation-Home-Master-Archive/blob/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Sodium_Blimp_Apt_337_8BF5/large_T034.png"/></td>
         <th>August 28 2013</th>
         <th>August 21 2013</th>
         <th>September 4 2013</th>
@@ -1013,7 +1013,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Summer House</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/SummerHouse/large_T042.png"/></td>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
         <th>December 11 2008</th>
@@ -1021,7 +1021,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>Sunlit Meadow</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Sunlit_Meadow_Apt_351E_F0B6/large_T033.png"/></td>
         <th>August 22 2012</th>
         <th>August 22 2012</th>
         <th>-</th>
@@ -1029,7 +1029,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>SuperStar - Jetsetter Private Plane</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Superstar_PrivateJet_FC9B_E3F1/large_T036.png"/></td>
         <th>March 7 2012</th>
         <th>March 7 2012</th>
         <th>-</th>
@@ -1101,7 +1101,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     </tr>
     <tr>
         <th>The Jewel of the Skies</th>
-        <th><img src=""/></td>
+        <th><img src="https://raw.githubusercontent.com/NagatoDEV/PlayStation-Home-Master-Archive/main/scee-home.playstation.net/c.home/prod2/live2/Scenes/Jewel_Of_The_Skies_B0C2_AB36/large_T035.png"/></td>
         <th>December 12 2012</th>
         <th>December 12 2012</th>
         <th>January 23 2013</th>
