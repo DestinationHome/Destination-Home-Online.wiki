@@ -14,7 +14,7 @@
 
 * CDN Snapshots
 * Documentation
-* EBOOTS/Selfs
+* EBOOTS/SELF
 * HDK's
 * Home .RAP `activation files` for `alpha/beta/debug` builds.
 * Home Builds `.PKG files, or HDD dumps are accepted`
