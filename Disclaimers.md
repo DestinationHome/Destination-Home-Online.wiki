@@ -1,5 +1,8 @@
 # This section is a Disclaimer overview in regards to the Destination Home Project.
 
+![NPIA00005_screenshot_2022_05_11_22_01_38](https://user-images.githubusercontent.com/67494727/168071083-70f25ac3-8292-495c-988a-248711d3c23f.png)
+
+
 Despite the lengthy development of the Destination Home project, there will unfortunately still be some missing services & functions at or after release. These missing features will be documented in this thread. However, as time progresses such services *may* come back to Home once the necessary backend implementations have been created for our production servers.
 
 # Information about playing online on Custom Firmware
