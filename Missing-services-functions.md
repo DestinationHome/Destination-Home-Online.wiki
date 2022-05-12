@@ -17,7 +17,40 @@
 
 - Any features implemented in the future will be documented table below:
 
-| Services  | Description | Has it been implemented? |
-| :---         |     :---:      |          :---: |
-| null  | null     | null   |
-| null    | null   | null     |
+<table>
+    <tr>
+        <td>Services: </td>
+        <td>Description:</td>
+        <td>Has it been implemented?</td>
+    </tr>
+      <tr>
+        <td>Null</td>
+        <td></td>
+        <td></td>
+    </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
