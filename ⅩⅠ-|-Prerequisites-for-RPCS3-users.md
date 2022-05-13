@@ -185,7 +185,7 @@
 - **Network Status**: Connected
 - **DNS**: To be announced.
 - **PSN Status:** RPCN 
-- IP/Hosts switches: Leave this option blank.
+- **IP/Hosts switches:** Leave this option blank.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/67494727/168255607-31abfcf8-4cb2-4a2e-bbac-da629e186201.png">
