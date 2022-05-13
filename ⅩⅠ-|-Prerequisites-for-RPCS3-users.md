@@ -1,6 +1,6 @@
 # This wiki page will detail users on every prerequisite/requirement before accessing Home online for the RPCS3 client.
 
-ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client** as we have made critical changes that are not in the core RPCS3 build. Our custom client has implemented new functions in order for online to work as intended for the end-user. 
+ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client** as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. 
 :---: | :---
 
 ![Screenshot_1](https://user-images.githubusercontent.com/67494727/168122397-b0ecaeb9-1651-4743-bfac-349ec54e85e3.png)
@@ -11,7 +11,7 @@
 :---: | :---
 
 
-ℹ️ | RPCS3 users will need to be whitelisted before accessing our servers. To get whitelisted please join our official discord [here]() for more information.
+ℹ️ | RPCS3 users will need to be whitelisted before accessing our servers. To get whitelisted please join our official discord [here](https://discord.com/invite/QguSBT3) for more information.
 :---: | :---
 
 ℹ️ | Users will need to create an [RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay) account to access our Home servers as well. 
@@ -19,4 +19,20 @@
 
 # How to create your own RPCN Account:
 
-**1.** 
+ℹ️ | RPCN is an open-source server that emulates P2P match-matching done on the PS3. RPCN can also be used to communicate with private servers for games that require a dedicated server for multi-player features. In this regard, games that require a custom server will not work unless a fan-made private server is created. This information was sourced from the official RPCS3/RPCN [wiki](https://wiki.rpcs3.net/index.php?title=Help:Netplay#Supported_titles).
+:---: | :---
+
+**1.** Ensure that you are utilizing our latest RPCS3 [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) for PlayStation®Home. 
+
+**2.** Next, you will need to navigate to the following setting `Configuration > RPCN > Account`. After being in the `RPCN: Configuration window` you want to ensure that your `Host:` value is set to the following address `np.rpcs3.net`
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168214198-fdff339e-c91c-4899-bb0a-da2ba4f3b002.png">
+</p>
+
+**3.** Now for the next process, you will want to create your unique `NPID` username. For instance, my name is `Nagato` in this field. Be sure to remember your username.
+
+<p align="center">
+  <img src="(https://user-images.githubusercontent.com/67494727/168214963-5f699513-a4a4-4f0b-b6b4-16e774f8c023.png">
+</p>
+
