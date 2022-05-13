@@ -51,11 +51,74 @@
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/168221467-6690ee5b-54ac-4129-a7e5-61ad856a2b05.png">
+  <img src="https://user-images.githubusercontent.com/67494727/168225780-2ed1b441-36c6-4fd2-b912-75e6ed091206.png">
 </p>
 
 
+⚠️| Please be sure to not give out your unique RPCN token as this information is private. From the last image where you see my email, RPCN token request is a **fake** token, along with a fictitious `NPID`. This sample is for tutorial/documentation purposes.
+:---: | :---
+
+**6.** Lastly, you should copy & paste your `RPCN Token` in the `Token` field and then click `Save` to save your RPCN configuration. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168227057-c720d9e3-6872-4f54-bf82-a2779916b5f8.png">
+</p>
+
+# Recommend Configuration Settings for PlayStation Home on RPCS3:
+
+ ℹ️ | In the next segment, we will focus on how to set all of the necessary/recommend settings to run Home in a stable environment. If you want to know RPCS3's recommended PC specifications to run RPCS3 please refer back to their [quick-start guide](https://rpcs3.net/quickstart).
+:---: | :---
+
+**1.** The first thing we need to do is open up the `Configuration` tab and navigate to the following option: `Configuration > CPU`
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168229006-028f38ae-4303-48e4-9934-d4881a057fbc.png">
+</p>
+
+**2.** After the `CPU` settings are open you will need to set your **CPU Configuration** as such:
+
+- **PPU Decoder:** Recompiler (LLVM)
+- **SPU Decoder:** Recompiler (LLVM)
+- **SPU XFloat Accuracy:** Approximate XFloat
+- **Additional Settings: Leave unchecked.
+- **TSX Instructions:** Leave blank.
+- **SPU Block Size:** Safe
+- **Preferred SPU Threads:** Auto
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168230238-d63574ff-7b6d-4a05-aa2e-f03cad369a29.png">
+</p>
+
+✅ | After setting your settings as showcased in the image above, be sure to click Apply to save your configuration.
+:---: | :---
 
 
-⚠️| Please be sure to not give out your unique RPCN token as this information is private.
+**2.** After the `GPU` settings are open you will need to set your **CPU Configuration** as such:
+
+:loudspeaker: | Note the following GPU settings are just the minimum requirements. If your hardware is more than capable of running above the recommended RPCS3 quick-start settings, you are free to upscale PlayStation®Home, which I highly recommend. 
+:---: | :---
+
+- **Renderer:** Vulkan 
+- **Graphics Device:** Select your dedicated GPU | In my case, I will be selecting my Graphic Device as `NVIDIA GeForce RTX 3050 Ti Laptop GPU`
+- **Aspect Ratio:** 16:9
+- **Framelimit:** Auto
+- **Anisotropic Filter:** Auto
+- **Framelimit:** Auto
+- **Anti-Aliasing:** Auto
+- **ZCULL Accuracy:** Approximate (Fast)
+- **Default Resolution:** 1280x720 (Recommended)
+- **Resolution Scale (Disable Strict Mode):** 100% Default
+- **Resolution Scale Threshold:** 24x24
+- **Upscaling:** Enable FRS Upscaling
+- **RCAS Sharpening Strength:** 50% (Default)
+- **Shader Mode:** Async (multi threaded)
+- **Number of Shader Compiler Threads:** Auto
+- **Additional Settings:** Asynchronous Texture Streaming
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168232838-f30ef629-9943-48f5-9c98-f1cf0e101453.png">
+</p>
+
+
+:arrows_clockwise: |
 :---: | :---
