@@ -80,7 +80,7 @@
 - **PPU Decoder:** Recompiler (LLVM)
 - **SPU Decoder:** Recompiler (LLVM)
 - **SPU XFloat Accuracy:** Approximate XFloat
-- **Additional Settings: Leave unchecked.
+- **Additional Settings:** Leave unchecked.
 - **TSX Instructions:** Leave blank.
 - **SPU Block Size:** Safe
 - **Preferred SPU Threads:** Auto
