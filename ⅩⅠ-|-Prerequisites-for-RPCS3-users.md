@@ -119,6 +119,84 @@
   <img src="https://user-images.githubusercontent.com/67494727/168232838-f30ef629-9943-48f5-9c98-f1cf0e101453.png">
 </p>
 
+✅ | After setting your settings as showcased in the image above, be sure to click Apply to save your configuration.
+:---: | :---
 
-:arrows_clockwise: |
+**3.** Next switch to the `Audio` tab, and set your settings as follows:
+
+- **Audio Out**: Cubeb
+- **Audio Channels:** Downmix to Stereo
+- **Audio Settings:** Leave the following option unchecked `Convert to 16-bit`  
+- **Music Handler:** Qt
+- **Microphone Type:** Disabled
+- **Audi Provider:** CellAudio
+- **Master:** 100%
+- **Buffering:** `Enable Buffering`| Make sure this option is checked.
+- **Audio Buffer Duration:** 100 ms
+- **Enable Time Stretching:** Leave the following option unchecked `Enable Time Stretching` 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168238300-a17eec7d-eff1-493a-bcfb-df03f7ff99f4.png">
+</p>
+
+**4.** Next switch to the `I/O` tab, and set your settings as follows:
+
+✅ | After setting your settings as showcased in the image above, be sure to click Apply to save your configuration.
+:---: | :---
+
+- **Keyboard Handler**: Basic
+- **Mouse Handler**: Basic
+- **Move Handler**: Null
+- **Pad Handler Mode*: Single-threaded
+- **Camera Input**: Unknown
+- **Camera Handler**: Null
+- **Camera**: Default
+- **Camera Flip**: No
+- **Buzz! emulated controller**: Null (use real Buzzers)
+- **DJ Hero emulated turntable**: Null
+- **Guitar Hero Live emulated guitar**: Null
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168244376-fb447603-592e-4ee4-8324-79175c86d12e.png">
+</p>
+
+**5.** Next switch to the `System` tab, and set your settings as follows:
+
+:loudspeaker: | Note for this setting window, this should be depending on your own preferences. For instance, if you speak another language please choose your native language. 
+:---: | :---
+
+- **Keyboard Handler**: English (US)
+- **Keyboard Handler*: America
+- **Keyboard Handler*: Enter with cross
+- **Disc cache*: Leave the following option unchecked `Clear cache automatically`  
+- **Keyboard Handler**: English keyboard (US standard)
+- **Console Time**: Set to Now | This will choose the current time & date, which is important since some minigames use the internal timeclock from the PS3.
+- **Homebrew**: Leave the following option unchecked `Enable /host_root/`  
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168250036-1f6c88fe-906e-42a1-92f8-0cd4141dddb5.png">
+</p>
+
+**6.** Next switch to the `Network` tab, and set your settings as follows:
+
+⚠️| The following Network Configuration settings are imperative to set correctly as this is the main method to access the Destination Home Online servers. Additionally, you will need to contact one of the developers to whitelist your RPCN ID before accessing our servers, to get whitelisted please join our Discord [here](https://discord.com/invite/QguSBT3).
+:---: | :---
+
+- **Keyboard Handler**: English (US)
+- **Keyboard Handler**: English (US)
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/168255607-31abfcf8-4cb2-4a2e-bbac-da629e186201.png">
+</p>
+
+**7.** Next switch to the `Advanced` tab, and set your settings as follows:
+
+- **Firmware Libraries**: Enable | libvdec.sprx (This fixes videos that use to display distorted visuals).
+
+![libvdec sprx-video-fixed](https://user-images.githubusercontent.com/67494727/168256990-cd772633-de53-425b-8398-4cd804a135eb.png)
+
+
+# PlayStation Home 1.87 Patch for MLAA:
+
+:arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the patch [here]().
 :---: | :---
