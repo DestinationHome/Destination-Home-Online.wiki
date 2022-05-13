@@ -33,6 +33,6 @@
 **3.** Now for the next process, you will want to create your unique `NPID` username. For instance, my name is `Nagato` in this field. Be sure to remember your username.
 
 <p align="center">
-  <img src="(https://user-images.githubusercontent.com/67494727/168214963-5f699513-a4a4-4f0b-b6b4-16e774f8c023.png">
+  <img src="https://user-images.githubusercontent.com/67494727/168214963-5f699513-a4a4-4f0b-b6b4-16e774f8c023.png">
 </p>
 
