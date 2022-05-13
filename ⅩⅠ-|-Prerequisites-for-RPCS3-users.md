@@ -182,8 +182,10 @@
 ⚠️| The following Network Configuration settings are imperative to set correctly as this is the main method to access the Destination Home Online servers. Additionally, you will need to contact one of the developers to whitelist your RPCN ID before accessing our servers, to get whitelisted please join our Discord [here](https://discord.com/invite/QguSBT3).
 :---: | :---
 
-- **Keyboard Handler**: English (US)
-- **Keyboard Handler**: English (US)
+- **Network Status**: Connected
+- **DNS**: To be announced.
+- **PSN Status:** RPCN 
+- IP/Hosts switches: Leave this option blank.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/67494727/168255607-31abfcf8-4cb2-4a2e-bbac-da629e186201.png">
@@ -200,3 +202,5 @@
 
 :arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the patch [here]().
 :---: | :---
+
+- Need to document the steps at a later time. `5/13/2022`
