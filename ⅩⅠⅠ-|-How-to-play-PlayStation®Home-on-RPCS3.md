@@ -28,6 +28,6 @@ Is located and then click `Open`. After that, you should see the `PKG Decrypted/
 
 # Profit!
 
-You're almost there, all you need to do is double click the PlayStation®Home icon in RPCS3! As long as you followed all the perquisites you should be back in Harbour Studio ready to dive back into Home's ecosystem!
+You're almost there, all you need to do is double click the PlayStation®Home icon in RPCS3! As long as you followed all the prerequisites and have an **active network connection** you should be back in Harbour Studio ready to dive back into Home's ecosystem!
 
 ![NPIA00005_screenshot_2022_05_13_07_30_16](https://user-images.githubusercontent.com/67494727/168274476-d7389145-b53e-49a4-8407-2281a3f1c2ff.png)
