@@ -17,6 +17,17 @@
 ℹ️ | Users will need to create an [RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay) account to access our Home servers as well. 
 :---: | :---
 
+# How to install firmware on RPCS3:
+
+ℹ️ | This section will detail how to install the latest firmware on RPCS3. As of creating this page `5/13/2022` the latest PlayStation 3 System Software is version [4.89](http://dus01.ps3.update.playstation.net/update/ps3/image/us/2022_0510_95307e1b51d3bcc33a274db91488d29f/PS3UPDAT.PUP). 
+:---: | :---
+
+```
+MD5 Hash for Version 4.89: 95307e1b51d3bcc33a274db91488d29f
+```
+
+**1.** 2~do.
+
 # How to create your own RPCN Account:
 
 ℹ️ | RPCN is an open-source server that emulates P2P match-matching done on the PS3. RPCN can also be used to communicate with private servers for games that require a dedicated server for multi-player features. In this regard, games that require a custom server will not work unless a fan-made private server is created. This information was sourced from the official RPCS3/RPCN [wiki](https://wiki.rpcs3.net/index.php?title=Help:Netplay#Supported_titles).
