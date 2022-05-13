@@ -14,7 +14,7 @@
     - `File > Install Packages/Raps/Edats`. 
      - Find the directory where the ```PlayStation-Home-Online-OFW-EP9000-NPIA00005_00-HOME000000000001-A0187-V0100.pkg``` file is located and then click `Open`. After that, you should see the `PKG Decrypted/Installer` dialog box and it will you do you want to install the following package, simply click `Yes`.
 
-![Install PKG File](https://user-images.githubusercontent.com/67494727/168267227-f2d3d0b4-326f-4ab3-9db3-26e55d4e0262.png 
+![Install PKG File](https://user-images.githubusercontent.com/67494727/168267227-f2d3d0b4-326f-4ab3-9db3-26e55d4e0262.png) 
 
 ![PKG-FileDirectory](https://user-images.githubusercontent.com/67494727/168267228-9befef5a-ba30-4cb6-9d96-67713afde18e.png)
 
