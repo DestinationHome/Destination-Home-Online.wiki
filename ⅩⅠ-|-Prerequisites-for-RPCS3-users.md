@@ -147,7 +147,7 @@
 - **Keyboard Handler**: Basic
 - **Mouse Handler**: Basic
 - **Move Handler**: Null
-- **Pad Handler Mode*: Single-threaded
+- **Pad Handler Mode**: Single-threaded
 - **Camera Input**: Unknown
 - **Camera Handler**: Null
 - **Camera**: Default
@@ -166,9 +166,9 @@
 :---: | :---
 
 - **Keyboard Handler**: English (US)
-- **Keyboard Handler*: America
-- **Keyboard Handler*: Enter with cross
-- **Disc cache*: Leave the following option unchecked `Clear cache automatically`  
+- **Keyboard Handler**: America
+- **Keyboard Handler**: Enter with cross
+- **Disc cache**: Leave the following option unchecked `Clear cache automatically`  
 - **Keyboard Handler**: English keyboard (US standard)
 - **Console Time**: Set to Now | This will choose the current time & date, which is important since some minigames use the internal timeclock from the PS3.
 - **Homebrew**: Leave the following option unchecked `Enable /host_root/`  
