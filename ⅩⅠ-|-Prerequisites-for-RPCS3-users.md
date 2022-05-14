@@ -221,10 +221,10 @@ MD5 Hash for Version 4.89: 95307e1b51d3bcc33a274db91488d29f
 ![patches-root-folder](https://user-images.githubusercontent.com/67494727/168447484-5ddf084e-eac2-4168-9b10-d16d534d1fda.png)
 
 **3.** In RPCS3, go to `Manage > Game Patches`. After waiting for a few moments, you should see the **Update Dialog? dialog box**. It will ask you **Do you want to update?** click `No` to not update patches. Next in the search bar type `PlayStation:Home` and then find `PlayStation: Home > NPIA00005 v.01.87 > Tick the checkbox for Disable MLAA > Apply > Save`. If you are stuck on this step please refer to the [video]() supplemental resource.
-https://user-images.githubusercontent.com/67494727/168448794-a7e19610-a3c2-40e6-961a-b12b81a3274e.mp4
+
+<a href="https://youtu.be/_zBbcoffPCQ" target="_blank">
+ <img src="https://user-images.githubusercontent.com/67494727/168450433-5fe546f1-da6e-4889-af6c-6917b1d3b335.png" alt="Watch the video" width="1280" height="720" border="10" />
+</a>
 
 
-
-
-https://user-images.githubusercontent.com/67494727/168448409-a6f5db8a-baf0-44a7-915f-41455f1c2bf7.mp4
 
