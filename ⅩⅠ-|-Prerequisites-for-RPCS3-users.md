@@ -214,4 +214,17 @@ MD5 Hash for Version 4.89: 95307e1b51d3bcc33a274db91488d29f
 :arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the patch [here](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/patch.yml). If you are interested to see the contents/code of this patch you can check it out our Gist [repo](https://gist.githubusercontent.com/I-Knight-I/70f1a297ae1c23d09f2d1356a6eb7d9d/raw/b679ce21b5d9d4ee374f57b63ff56df56e1c16c3/patch.yml). 
 :---: | :---
   
-- After you have downloaded our official `patch.yml` file that has been provided to you in this guide and our [releases]() page
+**1.** After you have downloaded our official `patch.yml` file that has been provided to you in this guide and our [releases]() page. Ensure that your RPCS3 client is **active**.
+
+**2.** In the `root` of your RPCS3 folder, you want to create a folder called `patches` if it's not already in your directory.
+
+![patches-root-folder](https://user-images.githubusercontent.com/67494727/168447484-5ddf084e-eac2-4168-9b10-d16d534d1fda.png)
+
+**3.** In RPCS3, go to `Manage > Game Patches`. After waiting for a few moments, you should see the **Update Dialog? dialog box**. It will ask you **Do you want to update?** click `No` to not update patches. Next in the search bar type `PlayStation:Home` and then find `PlayStation: Home > NPIA00005 v.01.87 > Tick the checkbox for Disable MLAA > Apply > Save`. If you are stuck on this step please refer to the video below as a supplemental resource.
+https://user-images.githubusercontent.com/67494727/168448794-a7e19610-a3c2-40e6-961a-b12b81a3274e.mp4
+
+
+
+
+https://user-images.githubusercontent.com/67494727/168448409-a6f5db8a-baf0-44a7-915f-41455f1c2bf7.mp4
+
