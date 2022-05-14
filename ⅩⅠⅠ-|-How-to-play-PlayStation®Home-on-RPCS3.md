@@ -2,7 +2,7 @@
 
 ![PlayStationÂ®Home](https://user-images.githubusercontent.com/67494727/166852949-556d4666-f23e-4eed-b548-4ed123156bf0.png)
 
-⚠️| Assuming that you did follow ALL of the [prerequisites](https://github.com/DestinationHome/Destination-Home-Online/wiki/%E2%85%A9%E2%85%A0-%7C-Prerequisites-for-RPCS3-users) as stated in this wiki resource. You are ready to download the custom PlayStation®Home Online package [client](https://github.com/DestinationHome/Destination-Home-Online/releases/tag/V1.00).
+⚠️| Assuming that you did follow ALL of the [prerequisites](https://github.com/DestinationHome/Destination-Home-Online/wiki/%E2%85%A9%E2%85%A0-%7C-Prerequisites-for-RPCS3-users) as stated in this wiki resource. You are ready to download the custom PlayStation®Home Online package [client](https://github.com/DestinationHome/Destination-Home-Online/releases/tag/V1.00). If you have NOT completed all prerequisites you will experience either critical issues/bugs that will not allow you to play on our online services. 
 :---: | :---
 
 # Installing the Custom PlayStation®Home Online Package:
