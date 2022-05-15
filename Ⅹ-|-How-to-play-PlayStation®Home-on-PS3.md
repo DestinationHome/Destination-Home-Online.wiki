@@ -97,6 +97,10 @@ Now that you are on `ps3exploit.com` you want to hover over the `PS3HEN` tab. Wi
 
 **14.** Now that you have successfully installed HFW/HEN onto your device and you’ve just restarted your console, please connect your USB drive to the `right-most` USB slot (the one that is closest to your USB drive). Considering that you already have the PlayStation®Home 1.86 OFW patched PKG file on the `root` of your USB, please go to the `★ Enable HEN` option to launch the payload to allow you to run Homebrew. Once you get the HEN notification enabled you can now exit the browser.
 
+![PlayStation-Home-How-To-Install](https://user-images.githubusercontent.com/67494727/168465478-979090a9-6080-490f-8841-5ab6f426bf56.png)
+![PlayStation-Home-How-To-Install-5-6-step](https://user-images.githubusercontent.com/67494727/168465480-e66147fe-fc9b-42b8-a562-a40012428cee.png)
+
+
 ⚠️ | Once again be sure that you are not connected to PlayStation®Network while utilizing any sort of Homebrew or you are at risk of getting your console banned.
 :---: | :---
 
