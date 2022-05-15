@@ -100,12 +100,10 @@ Now that you are on `ps3exploit.com` you want to hover over the `PS3HEN` tab. Wi
 ⚠️ | Once again be sure that you are not connected to PlayStation®Network while utilizing any sort of Homebrew or you are at risk of getting your console banned.
 :---: | :---
 
-- Once you `★ Enable HEN` you should see `★ Package Manager` click `X` to open up Package Manager and go to the 2nd option that states `Install Package Files` you should see the PlayStation®Home 1.86 OFW patched PKG file. To install the PKG just hit `X` to install the package, once you installed the package you should see PlayStation®Home under the PlayStation™Network icon. If you are stuck on this step, please check out the comprehensive infographic below:
+- Once you `★ Enable HEN` you should see `★ Package Manager` click `X` to open up Package Manager and go to the 2nd option that states `★ Install Package Files > Standard > PlayStation-Home-Online-OFW-EP9000-NPIA00005_00-HOME000000000001-A0187-V0100.pkg` you should see the PlayStation®Home 1.86 OFW patched PKG file. To install the PKG just hit `X` to install the package, once you installed the package you should see PlayStation®Home under the PlayStation™Network icon. If you are stuck on this step, please check out the comprehensive infographic below:
 
 ![PlayStation-Home-How-To-Install](https://user-images.githubusercontent.com/67494727/168465478-979090a9-6080-490f-8841-5ab6f426bf56.png)
 ![PlayStation-Home-How-To-Install-5-6-step](https://user-images.githubusercontent.com/67494727/168465480-e66147fe-fc9b-42b8-a562-a40012428cee.png)
-
-
 
 <h2 align="center">🧰 Switching to our Public DNS Settings</h2>
 
