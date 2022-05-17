@@ -19,14 +19,24 @@
 
 # How to install firmware on RPCS3:
 
-ℹ️ | This section will detail how to install the latest firmware on RPCS3. As of creating this page `5/13/2022` the latest PlayStation 3 System Software is version [4.89](http://dus01.ps3.update.playstation.net/update/ps3/image/us/2022_0510_95307e1b51d3bcc33a274db91488d29f/PS3UPDAT.PUP). 
+ℹ️ | This section will detail how to install the latest firmware on RPCS3. As of creating this page on `5/13/2022` the latest PlayStation 3 System Software is version [4.89](http://dus01.ps3.update.playstation.net/update/ps3/image/us/2022_0510_95307e1b51d3bcc33a274db91488d29f/PS3UPDAT.PUP). 
 :---: | :---
 
 ```
 MD5 Hash for Version 4.89: 95307e1b51d3bcc33a274db91488d29f
 ```
 
-**1.** 2~do.
+**1.** Assuming you've downloaded the latest PlayStation 3 System Software version which is `4.89` as of `5/17/2022`. Navigate to the file directory where you have downloaded the `PS3UPDATE.PUP` as you will need to remember this location for **Step 2**.
+
+**2.** Ensure that you have the custom RPCS3 client booted up on your PC. Next, you want to go to `File > Install Firmware` which will ask you to navigate to the directory where you have downloaded the `PS3UPDAT.PUP` file. Once you have selected the `PS3UPDAT.PUP` file from your given directory in the Windows Explorer File System menu click `Open` to install the PS3 firmware on your RPCS3 environment. Down below here are pictures representing the following steps:
+
+![Screenshot_21](https://user-images.githubusercontent.com/67494727/168890015-412fc378-631e-40ce-aa8b-4b7cf7c95f9a.png)
+
+![Step 2 and 3 Firmware RPCS3](https://user-images.githubusercontent.com/67494727/168893359-4ab882ab-5510-481d-9938-1d9c5d071243.png)
+
+**3.** Once you have selected/open the `PS3UPDAT.PUP` file on **RPCS3** you should see the `RPCS3 Firmware Installer dialog box` that will ask you to install the latest firmware to your client. Simply click `Yes` to continue with this process. Once done, you will need to wait for the installation process to complete which can take a couple of moments. After this, you are now ready to start creating your RPCN account for PlayStation®Home!
+
+![Step 4-Click-Yes-RPCS3-Firmware-Installer](https://user-images.githubusercontent.com/67494727/168894326-0c12d5e5-f2f0-4127-8c67-5a3119c5b88c.png)
 
 # How to create your own RPCN Account:
 
