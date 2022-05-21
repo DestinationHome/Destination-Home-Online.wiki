@@ -45,7 +45,7 @@
 ℹ️ | Make sure as well to disable your Wi-Fi connection and take any disc that might be in your PS3 Blu-ray drive. This ensures that you’re not downloading the latest live firmware from Sony's Servers for the PS3.
 :---: | :---
 
-ℹ️ | Now go into System Settings and Update via Storage Media. If you have done everything correctly, you should see the following screen:![121427753-14917180-c943-11eb-9bae-1c2ba0e28576](https://user-images.githubusercontent.com/67494727/166143719-f3f0757c-21b8-4eeb-93d2-abe5352ac218.png)
+ℹ️ | Now go into System Settings and Update via Storage Media. If you have done everything correctly, you should see the following screen:![Screenshot 2022-05-20 08-49-22](https://user-images.githubusercontent.com/67494727/169661334-6eaba0a1-1766-4aad-ad3a-cbfb29eaed34.png)
 :---: | :---
 
 ℹ️ | If you see this screen just click OK and proceed with the on-screen instructions. Once your PS3 has successfully updated we can start on the next segment of this process which is activating **HEN Enabler**.
@@ -83,11 +83,11 @@ Now that you are on `ps3exploit.com` you want to hover over the `PS3HEN` tab. Wi
 
 ![STEP 5](https://user-images.githubusercontent.com/67494727/166164222-60302eac-0e88-4784-b768-28a7a6739142.png)
 
-**11.** The next option that you want to select within the `PS3 HEN Installer page` is `Install HEN` only if you got the `HEN installer initialized successfully message`. Once HEN has been activated you should get an image that states `Welcome to HEN 3.03`.
+**11.** The next option that you want to select within the `PS3 HEN Installer page` is `Install HEN` only if you got the `HEN installer initialized successfully message`. Once HEN has been activated you should get an image that states `Welcome to HEN 3.1.0`.
 
 ![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164317-e4899e47-05ba-43d9-8cdc-0b264b4cd4ec.png)
 
-**12.** Once you see the `Welcome to HEN 3.03 message` you can exit out of the `Internet Browser`. Once you have exited the browser, you should see a package `.pkg file` being downloaded to your PS3. The file is 11MB and is called `Latest_HEN_Installer_signed.pkg` Let this package file be fully installed before restarting your PS3.
+**12.** Once you see the `Welcome to HEN 3.1.0 message` you can exit out of the `Internet Browser`. Once you have exited the browser, you should see a package `.pkg file` being downloaded to your PS3. The file is 11MB and is called `Latest_HEN_Installer_signed.pkg` Let this package file be fully installed before restarting your PS3.
 
 ![Latest HEN installer signed pkg](https://user-images.githubusercontent.com/67494727/166173568-5a64d822-d1e0-4a6c-95fd-1d893f5e6095.png)
 
