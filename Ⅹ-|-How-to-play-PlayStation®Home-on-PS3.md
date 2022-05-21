@@ -16,7 +16,7 @@
 
 **1.** Download the latest [PlayStation®Home 1.86 OFW patched PKG file]() and download it to any file directory on your computer.
 
-**2.** Download and install the [latest version of Hybrid Firmware](https://github.com/DestinationHome/Destination-Home-Online/releases/download/test/PS3UPDAT.PUP) "HFW" which is 4.89 `As of 5/1/2022`.
+**2.** Download and install the [latest version of Hybrid Firmware](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/PS3UPDAT.PUP) "HFW" which is 4.89 `As of 5/21/2022`.
 
   ```
    MD5 Hash for 4.89 HFW: 1746FD1A7BA9F6DBB9428C9C64B54B0A
