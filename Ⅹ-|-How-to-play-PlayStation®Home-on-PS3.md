@@ -19,7 +19,7 @@
 **2.** Download and install the [latest version of Hybrid Firmware](https://github.com/DestinationHome/Destination-Home-Online/releases/download/test/PS3UPDAT.PUP) "HFW" which is 4.89 `As of 5/1/2022`.
 
   ```
-   MD5 Hash for 4.89 HFW: need to document l8r
+   MD5 Hash for 4.89 HFW: 1746FD1A7BA9F6DBB9428C9C64B54B0A
    ```
 
 ⚠️ | IMPORTANT INFORMATION: PLEASE CHECK YOUR MD5 Hash before updating your console to avoid any bricks. By checking your MD5 hash, you can verify that you're downloading the correct update and your firmware is not corrupt. You can use the [OnlineMD5](http://onlinemd5.com/) hash checker for this process. Please refer back to the [latest HEN tutorial](https://youtu.be/oJWhmBwlCcQ) if you need a reminder on how to check your MD5 hash.
@@ -34,7 +34,7 @@
 ℹ️ | Make sure that the filename is in all capital letters: `PS3UPDAT.PUP`
 :---: | :---
 
-ℹ️ | As well before installing the firmware on your PS3 please verify the MD5 hash via [OnlineMD5](http://onlinemd5.com/) hash. This is the MD5 Hash: `23F60BAF3C3D38BC77AA452E770D1248`
+ℹ️ | As well before installing the firmware on your PS3 please verify the MD5 hash via [OnlineMD5](http://onlinemd5.com/) hash. This is the MD5 Hash: `1746FD1A7BA9F6DBB9428C9C64B54B0A`
 :---: | :---
 
 ⚠️ | NOT VERIFYING YOUR MD5 HASH CAN RESULT IN A BRICKED CONSOLE. 
