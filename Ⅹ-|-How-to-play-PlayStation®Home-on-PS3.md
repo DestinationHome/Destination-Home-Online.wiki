@@ -9,7 +9,7 @@
 
 - In addition to this, users who **already** have PlayStation Home on their device should highly consider donating their data to the team as you will still need to download our custom package. By donating your PlayStation®Home data we can implement original Home content back into our online services. For more information on how you can help out the Destination Home Project check out the official guide PlayStation®Home Cache Extraction Guide [here](https://nagato.gitbook.io/playstation-home-cache-extraction-guide1/table-of-contents/updating-your-ps3-to-hybrid-firmware).
 
-⚠️ | Lastly, I also strongly suggest for users to watch my [official latest HEN how-to video guide](https://www.youtube.com/watch?v=oJWhmBwlCcQ) as it covers all of the necessary steps to convert your official firmware system to HFW/HEN. ![YouTube Thumbnails (8)](https://user-images.githubusercontent.com/67494727/166142560-e4efbe78-ae59-40f2-936a-6c7c145ea7a6.png)
+⚠️ | Lastly, I also strongly suggest for users to watch my [official latest HEN how-to video guide](https://youtu.be/gb1vdnsn70k) as it covers all of the necessary steps to convert your official firmware system to HFW/HEN. ![PS3-HEN-4 89](https://user-images.githubusercontent.com/67494727/169696162-e4f4a442-1285-4b13-8cf9-8eb3971aec5c.png)
 :---: | :---
 
 <h1 align="center">Without further ado, let's get back 🏠</h1>
