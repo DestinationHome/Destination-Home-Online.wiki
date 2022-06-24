@@ -40,6 +40,10 @@
 
 - `/cache upload <link here> [version] [size] [region]`
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/175508950-e8d4e2c6-ab33-4e5e-954f-93ddea546e0d.png">
+</p>
+
 - Note any **values** in `[square brackets]` are optional and can be added by completing the previous parameter with `TAB`. By adding such parameters like size or region gives the development team a preview of what to expect from your unique cache dump!
 
 # Will I have my original rewards, that I've once earned on original PlayStation®Home Servers?
