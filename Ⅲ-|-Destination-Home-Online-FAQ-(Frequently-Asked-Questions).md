@@ -35,6 +35,13 @@
 🌐 | If you already have the PlayStation®Home installed you will need to **delete** your version since our client has enhanced security components that allow you to connect to our private servers. However, BEFORE deleting your Home application, you should highly consider [donating your data](https://nagato.gitbook.io/playstation-home-cache-extraction-guide1/) to the team as we can restore even more Home online content for our network infrastructure solution and preserve any digital data that was once alive on Home's networking implementation. 
 :---: | :---
 
+🤖 | As of `6/23/2022` the Destination Home Team has now deployed our official Cache Bot that automatically accepts Home cache donations for our community in our Discord Server. To get started users can type in the following arguments/commands:
+:---: | :---
+
+- `/cache upload <link here> [version] [size] [region]`
+
+- Note any **values** in `[square brackets]` are optional and can be added by completing the previous parameter with `TAB`. By adding such parameters like size or region gives the development team a preview of what to expect from your unique cache dump!
+
 # Will I have my original rewards, that I've once earned on original PlayStation®Home Servers?
 
 🎁 | Sadly, users will need to re-earn rewards on our server as all original reward client data has never been archived as it was internally handled by Sony. However, on the brighter side of things, users can earn rewards again for both respective platforms: RPCS3/PS3 client. 
