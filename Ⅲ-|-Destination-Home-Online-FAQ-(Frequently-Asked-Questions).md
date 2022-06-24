@@ -35,10 +35,6 @@
 🌐 | If you already have the PlayStation®Home installed you will need to **delete** your version since our client has enhanced security components that allow you to connect to our private servers. However, BEFORE deleting your Home application, you should highly consider [donating your data](https://nagato.gitbook.io/playstation-home-cache-extraction-guide1/) to the team as we can restore even more Home online content for our network infrastructure solution and preserve any digital data that was once alive on Home's networking implementation. 
 :---: | :---
 
-# Destination Home Discord Cache Bot:
-
-![PlayStation Home Version Information](https://user-images.githubusercontent.com/67494727/175514840-ee007fd7-f077-460b-ba78-b78650203480.png)
-
 # 🤖 Destination Home Discord Cache Bot:
 
 ![PlayStation Home Version Information](https://user-images.githubusercontent.com/67494727/175514840-ee007fd7-f077-460b-ba78-b78650203480.png)
