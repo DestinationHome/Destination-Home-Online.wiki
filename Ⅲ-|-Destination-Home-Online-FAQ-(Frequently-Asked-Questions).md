@@ -1,4 +1,4 @@
-# Due to the influx of people joining our [Discord Server](https://www.youtube.com/channel/UCQhwhFevEgsRqMTHof7FwPQ), I've decided to compile a set of FAQs. Hopefully, this (FAQ) post will answer most of your inquiries about this project.
+# Due to the influx of people joining our [Discord Server](https://discord.com/invite/QguSBT3), I've decided to compile a set of FAQs. Hopefully, this (FAQ) post will answer most of your inquiries about this project.
 
 ![PlayStation_Home_6](https://user-images.githubusercontent.com/67494727/166856290-2d1f7939-a445-4c4f-aceb-589631fb1918.png)
  
@@ -35,7 +35,11 @@
 🌐 | If you already have the PlayStation®Home installed you will need to **delete** your version since our client has enhanced security components that allow you to connect to our private servers. However, BEFORE deleting your Home application, you should highly consider [donating your data](https://nagato.gitbook.io/playstation-home-cache-extraction-guide1/) to the team as we can restore even more Home online content for our network infrastructure solution and preserve any digital data that was once alive on Home's networking implementation. 
 :---: | :---
 
-🤖 | As of `6/23/2022` the Destination Home Team has now deployed our official Cache Bot that automatically accepts Home cache donations for our community in our Discord Server. To get started users can type in the following arguments/commands:
+# Destination Home Discord Cache Bot:
+
+![PlayStation Home Version Information](https://user-images.githubusercontent.com/67494727/175514840-ee007fd7-f077-460b-ba78-b78650203480.png)
+
+🤖 | As of `6/23/2022` the Destination Home Team has now deployed our official Cache Bot that automatically accepts Home cache donations for our community in our [Discord Server](https://discord.com/invite/QguSBT3). To get started users can type in the following arguments/commands:
 :---: | :---
 
 - `/cache upload <link here> [version] [size] [region]`
