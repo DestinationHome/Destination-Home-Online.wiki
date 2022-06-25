@@ -58,7 +58,7 @@
 ℹ️ | Installing HEN can take a while to install. The PS3 has to successfully receive a custom payload that will allow your PS3 to be hacked. This process can take multiple tries before HEN is initialized on your device. As well this process may require you to reset your PS3 MULTIPLE TIMES.
 :---: | :---
 
-**7.** First we need to configure our **Network Settings** in the PS3 **Internet Browser**. Under the `Network` column in *XMB*, please enter into the `Internet Browser` application. Once you're in the Internet Browser we're going to delete some files within the browser. Click <img src="https://user-images.githubusercontent.com/67494727/175775343-ff37e157-1e8b-4de1-92e8-1a228fdc9b38.png" width="32" height="32"> on your PS3 controller which will display a side menu as showcased here:
+**7.** First we need to configure our **Network Settings** in the PS3 **Internet Browser**. Under the `Network` column in *XMB*, please enter into the `Internet Browser` application. Once you're in the Internet Browser we're going to delete some files within the browser. Click `Triangle` on your PS3 controller which will display a side menu as showcased here:
 
 ![118722428-24ada980-b7fa-11eb-9a0a-ded123132166](https://user-images.githubusercontent.com/67494727/166163715-96343599-5919-4439-a8d0-ee5537a3b94e.png)
 
