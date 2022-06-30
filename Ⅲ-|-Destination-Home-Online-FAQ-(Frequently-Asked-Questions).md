@@ -28,6 +28,10 @@
 👕 | Any purchases you made in-game prior to PlayStation Home's closure on April 1st, 2015 will once again be accessible to you IF you're using your ORIGINAL ACCOUNT. Barring any potential risks involved with accessing the game post-closure, we're also unsure if this will have a reaction from Sony so it's best to tread lightly -- though a response from them is probably unlikely. (Things not stored on your PSN account are excluded from this e.g. rewards, furniture layout, etc).
 :---: | :---
 
+
+⚠️ | will type about rpcs3 stuff here later.
+:---: | :---
+
 # If I already have PlayStation®Home installed can I just access the Destination Home Servers, with a simple DNS change?
 
 ![Screenshot_2022-04-30_15-53-38](https://user-images.githubusercontent.com/67494727/168073465-9c0ab7a7-362a-4ead-a0a9-9f79a25bf15e.png)
