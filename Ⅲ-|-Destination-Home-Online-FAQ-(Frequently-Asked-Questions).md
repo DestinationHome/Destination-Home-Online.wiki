@@ -31,13 +31,12 @@ Just with any massively multiplayer online title, our online services will go th
        - Phase III: 100 people.
        - Phase IV: All donators/boosters.
     
-- **3.** *Closed Beta* [**Session 2**] -- As above but with improvements, fixes and more content added to our client.
+- **3.** *Closed Beta* [**Session 2**] - As above but with improvements, fixes and more content added to our client.
 - **4.** *Open Beta* -- Early Access available to **all members** of the [Discord](https://discord.gg/QguSBT3).
 - **5.** *Official Release*.  
     
 ⚠️ | Note there is no *ETA* for each stage! Developers work in their **free time** and any real life responsibilities e.g., *college*, *work*, *family matters* will dramatically affect progress; please be patient.
 :---: | :---   
-
 
 # Will I need a PSN account? | Details if users will need a PSN account for PlayStation®Home.
 
