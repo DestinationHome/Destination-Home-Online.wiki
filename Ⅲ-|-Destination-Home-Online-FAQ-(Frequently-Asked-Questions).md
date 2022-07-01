@@ -18,7 +18,10 @@
 
 ![Screenshot 2021-11-24 15-23-49](https://user-images.githubusercontent.com/67494727/166856812-07b7f1b4-113e-4ecd-b511-9bb8d05c58db.png)
 
-🏆| The simple answer is yes! The 1.86 retail client will have trophy support.
+🏆| The simple answer is yes! The 1.86 retail client will have trophy support on the original PlayStation 3.
+:---: | :---
+
+⚠️ | Note by earning trophies on PlayStation®Home certain trophy sites *might* ban/dismiss you from earning trophies from a defunct title such as PlayStation Home. The Destination Home Team, are not responsible for such risk.
 :---: | :---
 
 # Will we have our original clothing on PlayStation®Home.
