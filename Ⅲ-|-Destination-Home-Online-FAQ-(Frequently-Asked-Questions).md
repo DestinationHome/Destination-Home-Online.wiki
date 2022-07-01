@@ -29,7 +29,7 @@
 :---: | :---
 
 
-⚠️ | will type about rpcs3 stuff here later.
+⚠️ | Note your original purchases will not be synced to **RPCN** as your items are tied into PlayStation Network’s entitlement infrastructure.
 :---: | :---
 
 # If I already have PlayStation®Home installed can I just access the Destination Home Servers, with a simple DNS change?
@@ -60,6 +60,8 @@
 - Note any **values** in `[square brackets]` are *optional* and can be added by completing the previous parameter with `TAB`. By adding such parameters like `size` or `region` gives the development team a preview of what to expect from your unique cache dump!
 
 # Will I have my original rewards, that I've once earned on original PlayStation®Home Servers?
+
+![C5D57B11-6FAE-4813-B7EB-9F6113C274D8](https://user-images.githubusercontent.com/67494727/176810890-a22d0686-da36-4999-818a-4a16ab3e5c99.jpeg)
 
 🎁 | Sadly, users will need to re-earn rewards on our server as all original reward client data has never been archived as it was internally handled by Sony. However, on the brighter side of things, users can earn rewards again for both respective platforms: RPCS3/PS3 client. 
 :---: | :---
