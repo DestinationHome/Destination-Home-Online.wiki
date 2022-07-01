@@ -75,7 +75,7 @@
 
 ![NPIA00005_screenshot_2022_05_14_12_29_45](https://user-images.githubusercontent.com/67494727/176898176-a173b07b-a14f-432f-afd9-31c01cbd349b.png)
 
-🎮× 💻| RPCS3 and PS3 clients are connected to one centralized network services, meaning clients will be able to fully interact with each other in the same lobby. However, there are some technical limitations/bugs that will cause certain games not to work as intended when it come to full cross-client support.
+🎮×💻| RPCS3 and PS3 clients are connected to one centralized network services, meaning clients will be able to fully interact with each other in the same lobby. However, there are some technical limitations/bugs that will cause certain games not to work as intended when it come to full cross-client support.
 :---: | :---
 
 - For instance, the **Personal Water Craft Jet Ski Race** minigame in **Granzella Southern Island Hideaway** only users on the **PS3 client** will be able to successfully connect to a multiplayer lobby session. In contrast **RPCS3** users will unfortunately not be able to join as certain network functions on **[RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay)** has not fully implemented to support all of the necessary **PlayStation®Network** authentication service calls.
