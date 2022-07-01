@@ -12,7 +12,7 @@
  ℹ️ | Currently we are in our closed/internal **Alpha-Testing phase**. During this time we are working on fixing the following network services & functions within Home's intricate  ecosystem.
 :---: | :---  
 
-- [x] Adding additional security services to protect our future database, as we know Home had many exploits during it's time on the **PLAYSTATION®3**.
+- [x] Adding additional **security services** to protect our future network & community, as we know Home had many fame-breaking **exploits** during it's time on the **PLAYSTATION®3**.
 - [x] Ensuring that our Home client is compatible with all PS3 firmware e.g., [4.89 offical firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/).
 - [x] Fixing any broken services & functions e.g., broken video content, network activity between minigames. 
 - [ ] Localization for all objects & all public/private scenes.
