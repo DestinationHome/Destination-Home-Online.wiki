@@ -24,6 +24,8 @@
 ⚠️ | Note by earning trophies on PlayStation®Home certain trophy sites *might* ban/dismiss you from earning trophies from a defunct title such as PlayStation Home. The Destination Home Team, are not responsible for such risk.
 :---: | :---
 
+- Thank you Anteojos for this question suggestion. 
+
 # Will we have our original clothing on PlayStation®Home.
 
 ![Screenshot_2022-05-02_08-59-18](https://user-images.githubusercontent.com/67494727/166857716-c3afdb5a-e96b-4dda-800b-db0796f6a975.png)
