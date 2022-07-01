@@ -2,6 +2,23 @@
 
 ![PlayStation_Home_6](https://user-images.githubusercontent.com/67494727/166856290-2d1f7939-a445-4c4f-aceb-589631fb1918.png)
  
+# When will PlayStation®Home Online be available to the public again? 
+
+  <p align="center">
+  <a href="https://discord.gg/QguSBT3"><img src="https://img.shields.io/badge/Testing%20Period-Alpha-orange"></a>
+
+![NPIA00005_screenshot_2022_05_11_21_59_37](https://user-images.githubusercontent.com/67494727/174608070-8d03ac8c-7429-4df1-9e5e-cf1c50c0c042.png)
+  
+ ℹ️ | Currently we are in our closed/internal **Alpha-Testing phase**. During this time we are working on fixing the following network services & functions within Home's intricate  ecosystem.
+:---: | :---  
+
+- [x] Adding additional security services to protect our future database, as we know Home had many exploits during it's time on the **PLAYSTATION®3**.
+- [x] Ensuring that our Home client is compatible with all PS3 firmware e.g., [4.89 offical firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/).
+- [x] Fixing any broken services & functions e.g., broken video content, network activity between minigames. 
+- [ ] Localization for all objects & all public/private scenes.
+- [x] Stress testing our current network infrastructure.
+
+
 # Will I need a PSN account? | Details if users will need a PSN account for PlayStation®Home.
 
 📶| Users will need to have an active [PlayStation™Network](https://www.playstation.com/en-us/playstation-network/) (PSN) account, to access PlayStation Home online.
