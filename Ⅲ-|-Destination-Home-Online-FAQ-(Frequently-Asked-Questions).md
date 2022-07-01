@@ -9,7 +9,7 @@
 
 ![NPIA00005_screenshot_2022_05_11_21_59_37](https://user-images.githubusercontent.com/67494727/174608070-8d03ac8c-7429-4df1-9e5e-cf1c50c0c042.png)
   
- ℹ️ | Currently we are in our closed/internal **Alpha-Testing phase**. During this time we are working on fixing the following network services & functions within Home's intricate  ecosystem.
+ ℹ️ | Currently we are in our closed/internal **Alpha-Testing phase**. During this time we are working on fixing the following network services & functions within Home's intricate ecosystem.
 :---: | :---  
 
 - [x] Adding additional **security services** to protect our future network & community, as we know Home had many fame-breaking **exploits** during it's time on the **PLAYSTATION®3**.
@@ -17,6 +17,26 @@
 - [x] Fixing any broken services & functions e.g., broken video content, network activity between minigames. 
 - [ ] Localization for all objects & all public/private scenes.
 - [x] Stress testing our current network infrastructure.
+
+Just with any massively multiplayer online title, our online services will go through rigorous development cycles/stages to ensure that once we fully release Home back to the masses, we can ensure that *most* issues are sorted out. Down below here are the following development roadmap/pipeline that we are adhering to.
+    
+- **1.** *Closed Alpha* - Internal testing by **Testers/Helpers** and **Developers**.
+    
+- **2.** *Closed Beta* [**Session 1**] - Testing by **Cache Donators** & **Nitro Boosters**.
+    
+    - **Closed Beta** access will be expanded in **four** incremental phases:
+    
+       - Phase I: 20 people.
+       - Phase II: 50 people.
+       - Phase III: 100 people.
+       - Phase IV: All donators/boosters.
+    
+- **3.** *Closed Beta* [**Session 2**] -- As above but with improvements, fixes and more content added to our client.
+- **4.** *Open Beta* -- Early Access available to **all members** of the [Discord](https://discord.gg/QguSBT3).
+- **5.** *Official Release*.  
+    
+⚠️ | Note there is no *ETA* for each stage! Developers work in their **free time** and any real life responsibilities e.g., *college*, *work*, *family matters* will dramatically affect progress; please be patient.
+:---: | :---   
 
 
 # Will I need a PSN account? | Details if users will need a PSN account for PlayStation®Home.
