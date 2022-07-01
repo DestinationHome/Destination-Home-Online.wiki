@@ -65,3 +65,21 @@
 
 🎁 | Sadly, users will need to re-earn rewards on our server as all original reward client data has never been archived as it was internally handled by Sony. However, on the brighter side of things, users can earn rewards again for both respective platforms: RPCS3/PS3 client. 
 :---: | :---
+
+# Are RPCS3 and PS3 servers separate? Can I share my "progress" between two services (RPCN & PlayStation®Network)? What about general cross-platform/cross-client support?
+
+![NPIA00005_screenshot_2022_05_14_12_29_45](https://user-images.githubusercontent.com/67494727/176898176-a173b07b-a14f-432f-afd9-31c01cbd349b.png)
+
+🎮× 💻| RPCS3 and PS3 clients are connected to one centralized network services, meaning clients will be able to fully interact with each other in the same lobby. However, there are some technical limitations/bugs that will cause certain games not to work as intended when it come to full cross-client support.
+:---: | :---
+
+- For instance, the **Personal Water Craft Jet Ski Race** minigame in **Granzella Southern Island Hideaway** only users on the **PS3 client** will be able to successfully connect to a multiplayer lobby session. In contrast **RPCS3** users will unfortunately not be able to join as certain network functions on **[RPCN](https://wiki.rpcs3.net/index.php?title=Help:Netplay)** has not fully implemented to support all of the necessary **PlayStation®Network** authentication service calls.
+
+![Thumbnail_Nagato_---2](https://user-images.githubusercontent.com/67494727/176916612-a755227c-d451-46a7-849b-056639cdd897.png)
+
+- Regarding "cross-saves" between your **PlayStation®Network** account on PS3 and your **RPCN** account on **RPCS3**, has yet to be determine by the development team as we have not yet determined the technical hurdles and compatibility issues this might cause between clients. However, with that being stated Home Services such as **avatar saves**, **rewards**, and **furniture layouts** are all entities that *can* perhaps be ported. Note, this function is currently not our main priority as of `7/1/2022` as we are focusing on our **network security architecture framework**.
+
+![NPIA00005_screenshot_2022_06_16_19_47_17](https://user-images.githubusercontent.com/67494727/176917247-a3f283b1-6b2c-4b49-83a4-c23ccd80e940.png)
+
+
+- Thank you **Rufis** for this question suggestion.
