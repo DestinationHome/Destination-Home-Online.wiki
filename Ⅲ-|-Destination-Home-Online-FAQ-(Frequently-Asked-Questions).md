@@ -38,6 +38,13 @@ Just with any massively multiplayer online title, our online services will go th
 ⚠️ | Note there is no *ETA* for each stage! Developers work in their **free time** and any real life responsibilities e.g., *college*, *work*, *family matters* will dramatically affect progress; please be patient.
 :---: | :---   
 
+# Will rewards/progress we earn during the Closed Beta persist after the 2-week period ends?
+
+![NPIA00005_screenshot_2022_08_13_19_21_50](https://user-images.githubusercontent.com/67494727/184516518-eb4c0482-220c-4dd8-9ed2-b736616e9de5.png)
+
+⌛| During anytime of our Closed Beta phases any items/rewards that a users earns can be wiped due to applying vital patches to our network services & management systems.
+:---: | :---
+
 # Will I need a PSN account? | Details if users will need a PSN account for PlayStation®Home.
 
 📶| Users will need to have an active [PlayStation™Network](https://www.playstation.com/en-us/playstation-network/) (PSN) account, to access PlayStation Home online.
