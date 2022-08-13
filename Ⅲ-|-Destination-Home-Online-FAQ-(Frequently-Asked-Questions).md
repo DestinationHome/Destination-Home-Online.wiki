@@ -45,6 +45,8 @@ Just with any massively multiplayer online title, our online services will go th
 ⌛| During anytime of our Closed Beta phases any items/rewards that a users earns can be wiped due to applying vital patches to our network services & management systems.
 :---: | :---
 
+* Thank you Fuzz for this question suggestion.
+
 # Will I need a PSN account? | Details if users will need a PSN account for PlayStation®Home.
 
 📶| Users will need to have an active [PlayStation™Network](https://www.playstation.com/en-us/playstation-network/) (PSN) account, to access PlayStation Home online.
