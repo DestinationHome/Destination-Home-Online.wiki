@@ -2,6 +2,7 @@
 
 ![PlayStationÂ®Home_3](https://user-images.githubusercontent.com/67494727/166851771-64ed4e39-70a7-4569-a2f0-45e48c9b7113.png)
 
+
 ℹ️ | Note that the following guide will **require** you to be on either **HEN/HFW (Hybrid Firmware)** or **Custom firmware** to install our custom PlayStation®Home package file for PS3. The Destination Home Team extremely recommends for users convert back to OFW *Official Firmware*. 
 :---: | :--- 
 
@@ -16,10 +17,10 @@
 
 **1.** Download the latest [PlayStation®Home 1.86 OFW patched PKG file]() and download it to any file directory on your computer.
 
-**2.** Download and install the [latest version of Hybrid Firmware](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/PS3UPDAT.PUP) "HFW" which is 4.89 `As of 5/21/2022`.
+**2.** Download and install the [latest version of Hybrid Firmware](https://mega.nz/file/PVRWULBQ#YMRfhIn6owEzXYTHZR4l_hiiRKr7BvtJWfWbO-IcEDw) "HFW" which is 4.90.1 `As of 3/30/2023`.
 
   ```
-   MD5 Hash for 4.89 HFW: 1746FD1A7BA9F6DBB9428C9C64B54B0A
+   MD5 Hash for 4.90.1 HFW: 5eaef6cf25b6c319228de713b270e464
    ```
 
 ⚠️ | IMPORTANT INFORMATION: PLEASE CHECK YOUR MD5 Hash before updating your console to avoid any bricks. By checking your MD5 hash, you can verify that you're downloading the correct update and your firmware is not corrupt. You can use the [OnlineMD5](http://onlinemd5.com/) hash checker for this process. Please refer back to the [latest HEN tutorial](https://youtu.be/oJWhmBwlCcQ) if you need a reminder on how to check your MD5 hash.
@@ -34,7 +35,7 @@
 ℹ️ | Make sure that the filename is in all capital letters: `PS3UPDAT.PUP`
 :---: | :---
 
-ℹ️ | As well before installing the firmware on your PS3 please verify the MD5 hash via [OnlineMD5](http://onlinemd5.com/) hash. This is the MD5 Hash: `1746FD1A7BA9F6DBB9428C9C64B54B0A`
+ℹ️ | As well before installing the firmware on your PS3 please verify the MD5 hash via [emn178.github.io](https://emn178.github.io/) hash. This is the MD5 Hash: `5eaef6cf25b6c319228de713b270e464`
 :---: | :---
 
 ⚠️ | NOT VERIFYING YOUR MD5 HASH CAN RESULT IN A BRICKED CONSOLE. 
@@ -45,7 +46,7 @@
 ℹ️ | Make sure as well to disable your Wi-Fi connection and take any disc that might be in your PS3 Blu-ray drive. This ensures that you’re not downloading the latest live firmware from Sony's Servers for the PS3.
 :---: | :---
 
-ℹ️ | Now go into System Settings and Update via Storage Media. If you have done everything correctly, you should see the following screen:![Screenshot 2022-05-20 08-49-22](https://user-images.githubusercontent.com/67494727/169661334-6eaba0a1-1766-4aad-ad3a-cbfb29eaed34.png)
+ℹ️ | Now go into System Settings and Update via Storage Media. If you have done everything correctly, you should see the following screen:![Screenshot 2022-05-20 08-49-22](https://2708855370-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FBh88rHM89CgIoiWCzo4Y%2Fuploads%2FbCf3srKqtlaqqo8sGv5Q%2FScreenshot_2023-03-13_20-44-05.png?alt=media&token=571ceb97-b229-46c9-8322-598e038b3181)
 :---: | :---
 
 ℹ️ | If you see this screen just click OK and proceed with the on-screen instructions. Once your PS3 has successfully updated we can start on the next segment of this process which is activating **HEN Enabler**.
@@ -53,7 +54,7 @@
 
 <h2 align="center">⚙️ Activating HEN Enabler</h2>
 
-<h4 align="center">Now that you have successfully installed HFW 4.89 onto your device. Now we need to install HEN.</h4>
+<h4 align="center">Now that you have successfully installed HFW 4.90.1 onto your device. Now we need to install HEN.</h4>
 
 ℹ️ | Installing HEN can take a while to install. The PS3 has to successfully receive a custom payload that will allow your PS3 to be hacked. This process can take multiple tries before HEN is initialized on your device. As well this process may require you to reset your PS3 MULTIPLE TIMES.
 :---: | :---
@@ -71,11 +72,11 @@
 - Make sure to `Delete Cache` and click `Yes` to confirm this setting.
 - Make sure to `Delete Authentication Information` to confirm this setting.
 
-**9.** Once all of the following settings have been initialized. Within the `Internet Browser` you want to go to [ps3xploit.me](http://ps3xploit.me/).
+**9.** Once all of the following settings have been initialized. Within the `Internet Browser` you want to go to [ps3addict.github.io](https://ps3addict.github.io/).
 
-![118725001-58d69980-b7fd-11eb-9134-4bef78ea0d68](https://user-images.githubusercontent.com/67494727/166163886-85866265-49d2-487b-9d19-0e7ea2350891.png)
+![118725001-58d69980-b7fd-11eb-9134-4bef78ea0d68](https://2708855370-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FBh88rHM89CgIoiWCzo4Y%2Fuploads%2FgPszCvRfm2KjVwpfJnYf%2Fscreenshot_2023_02_21_17_47_55.png?alt=media&token=484e0630-27ed-4172-b840-7a48bd4150d0)
 
-Now that you are on `ps3exploit.com` you want to hover over the `PS3HEN` tab. Within the PS3HEN tab, you want to select the `HEN Installer/Enabler` option. Once you have launched that option you should be redirected to the `PS3 HEN Installer page` which will download a file called `PS3HEN.p3t`
+Now that you are on `ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90` tab. Within the PS3HEN tab, you want to select the `HEN Installer/Enabler` option. Once you have launched that option you should be redirected to the `PS3 HEN Installer page` which will download a file called `PS3HEN.p3t`
 
 ![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164194-c512cd37-1ede-473d-bf80-1a57684327e3.png)
 
