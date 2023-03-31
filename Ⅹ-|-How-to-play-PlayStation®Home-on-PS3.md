@@ -23,12 +23,14 @@
    MD5 Hash for 4.90.1 HFW: 5eaef6cf25b6c319228de713b270e464
    ```
 
-⚠️ | IMPORTANT INFORMATION: PLEASE CHECK YOUR MD5 Hash before updating your console to avoid any bricks. By checking your MD5 hash, you can verify that you're downloading the correct update and your firmware is not corrupt. You can use the [OnlineMD5](http://onlinemd5.com/) hash checker for this process. Please refer back to the [latest HEN tutorial](https://youtu.be/oJWhmBwlCcQ) if you need a reminder on how to check your MD5 hash.
+⚠️ | IMPORTANT INFORMATION: PLEASE CHECK YOUR MD5 Hash before updating your console to avoid any bricks. By checking your MD5 hash, you can verify that you're downloading the correct update and your firmware is not corrupt. You can use the [emn178.github.io](https://emn178.github.io/online-tools/md5_checksum.html) hash checker for this process. Please refer back to the [latest HEN tutorial](https://youtu.be/oJWhmBwlCcQ) if you need a reminder on how to check your MD5 hash.
 :---: | :---
  
 **3.** The third step is to format your USB to `FAT32` with either Windows File Explorer or [Rufus](https://rufus.ie/en/). If your USB is already on `FAT32` you can skip this step. You can use this video [here](https://www.youtube.com/watch?v=Wg1aVe-PxT0), if you need a visual representation of how to correctly format your USB to FAT32 or you can use my [HEN tutorial](https://youtu.be/oJWhmBwlCcQ).
 
-**4.** The fourth step is to drag the PlayStation®Home 1.86 OFW patched PKG file to the `root` of your USB device.
+**4.** The fourth step is to drag the PlayStation®Home 1.86 OFW patched PKG file to the `root` of your USB device. Down below here is a graphic for your review:
+
+![Screenshot_23](https://user-images.githubusercontent.com/67494727/229220170-10c4bf1f-3fe5-4262-bd91-ec06d28babf3.png)
 
 **5.** Now that we are on file system `FAT32`, you will want to rename the HFW firmware to `PS3UPDAT.PUP`
 
