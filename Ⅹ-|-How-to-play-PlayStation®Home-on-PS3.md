@@ -34,8 +34,10 @@
 
 **5.** Now that we are on file system `FAT32`, you will want to rename the HFW firmware to `PS3UPDAT.PUP`
 
-ℹ️ | Make sure that the filename is in all capital letters: `PS3UPDAT.PUP`
+ℹ️ | Make sure that the filename is in all capital letters: `PS3UPDAT.PUP` You want to ensure that you transfer the `PS3UPDAT.PUP` file to the following directory on your `FAT32` USB device: `PS3/UPDATE/PS3UPDAT.PUP`.
 :---: | :---
+
+![spaces_Bh88rHM89CgIoiWCzo4Y_uploads_PruORFUV81NKvQkCEtGV_PS3 UPDATE](https://user-images.githubusercontent.com/67494727/229221251-939df2e2-cb4d-4e92-b419-1e86ac7bdf4d.png)
 
 ℹ️ | As well before installing the firmware on your PS3 please verify the MD5 hash via [emn178.github.io](https://emn178.github.io/) hash. This is the MD5 Hash: `5eaef6cf25b6c319228de713b270e464`
 :---: | :---
@@ -44,6 +46,8 @@
 :---: | :---
 
 **6.** Step 6 deals with **Updating our console**. Now that your USB is now formatted to `FAT32` and has the update file you can now plug your USB into the rightmost USB port on your PS3 (The USB port that is nearest to your Blu-ray drive).
+
+![YouTube Thumbnails (1)](https://user-images.githubusercontent.com/67494727/229221503-ba5917b6-c9cf-4fc0-9ab4-66acc710c52c.png)
 
 ℹ️ | Make sure as well to disable your Wi-Fi connection and take any disc that might be in your PS3 Blu-ray drive. This ensures that you’re not downloading the latest live firmware from Sony's Servers for the PS3.
 :---: | :---
@@ -78,7 +82,7 @@
 
 ![118725001-58d69980-b7fd-11eb-9134-4bef78ea0d68](https://2708855370-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FBh88rHM89CgIoiWCzo4Y%2Fuploads%2FejXvLhC7VI57edh49oqo%2FScreenshot_26.png?alt=media&token=9008e456-b5e3-4a2c-933a-def22fd006b4)
 
-Now that you are on `https://ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90)` tab.Once you have launched that option you should be redirected to the `PS3 HEN Inst aller page` which will download a file called `PS3HEN.p3t`
+Now that you are on `https://ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90)` tab.Once you have launched that option you should be redirected to the `PS3 HEN Installer page` which will download a file called `PS3HEN.p3t`
 
 ![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164194-c512cd37-1ede-473d-bf80-1a57684327e3.png)
 
