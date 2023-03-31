@@ -74,9 +74,9 @@
 
 **9.** Once all of the following settings have been initialized. Within the `Internet Browser` you want to go to [ps3addict.github.io](https://ps3addict.github.io/).
 
-![118725001-58d69980-b7fd-11eb-9134-4bef78ea0d68](https://2708855370-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FBh88rHM89CgIoiWCzo4Y%2Fuploads%2FgPszCvRfm2KjVwpfJnYf%2Fscreenshot_2023_02_21_17_47_55.png?alt=media&token=484e0630-27ed-4172-b840-7a48bd4150d0)
+![118725001-58d69980-b7fd-11eb-9134-4bef78ea0d68](https://2708855370-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FBh88rHM89CgIoiWCzo4Y%2Fuploads%2FejXvLhC7VI57edh49oqo%2FScreenshot_26.png?alt=media&token=9008e456-b5e3-4a2c-933a-def22fd006b4)
 
-Now that you are on `ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90` tab. Within the PS3HEN tab, you want to select the `HEN Installer/Enabler` option. Once you have launched that option you should be redirected to the `PS3 HEN Installer page` which will download a file called `PS3HEN.p3t`
+Now that you are on `https://ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90)` tab.Once you have launched that option you should be redirected to the `PS3 HEN Inst aller page` which will download a file called `PS3HEN.p3t`
 
 ![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164194-c512cd37-1ede-473d-bf80-1a57684327e3.png)
 
@@ -88,7 +88,7 @@ Now that you are on `ps3addict.github.io/` you want to hover over & select the f
 
 ![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164317-e4899e47-05ba-43d9-8cdc-0b264b4cd4ec.png)
 
-**12.** Once you see the `Welcome to HEN 3.1.0 message` you can exit out of the `Internet Browser`. Once you have exited the browser, you should see a package `.pkg file` being downloaded to your PS3. The file is 11MB and is called `Latest_HEN_Installer_signed.pkg` Let this package file be fully installed before restarting your PS3.
+**12.** Once you see the `Welcome to HEN 3.2.0 message` you can exit out of the `Internet Browser`. Once you have exited the browser, you should see a package `.pkg file` being downloaded to your PS3. The file is 11MB and is called `Latest_HEN_Installer_signed.pkg` Let this package file be fully installed before restarting your PS3.
 
 ![Latest HEN installer signed pkg](https://user-images.githubusercontent.com/67494727/166173568-5a64d822-d1e0-4a6c-95fd-1d893f5e6095.png)
 
@@ -101,7 +101,7 @@ Now that you are on `ps3addict.github.io/` you want to hover over & select the f
 ⚠️ | Once again be sure that you are not connected to PlayStation®Network while utilizing any sort of Homebrew or you are at risk of getting your console banned.
 :---: | :---
 
-- Once you `★ Enable HEN` you should see `★ Package Manager` click `X` to open up Package Manager and go to the 2nd option that states `★ Install Package Files > Standard > PlayStation-Home-Online-OFW-EP9000-NPIA00005_00-HOME000000000001-A0187-V0100.pkg` you should see the PlayStation®Home 1.86 OFW patched PKG file. To install the PKG just hit `X` to install the package, once you installed the package you should see PlayStation®Home under the PlayStation™Network icon. If you are stuck on this step, please check out the comprehensive infographic below:
+- Once you `★ Enable HEN` you should see `★ Package Manager` click `X` to open up Package Manager and go to the 2nd option that states `★ Install Package Files > Standard > PlayStation-Home-Online-Beta-2-Phase-[1-12-2023].pkg` you should see the PlayStation®Home 1.86 OFW patched PKG file. To install the PKG just hit `X` to install the package, once you installed the package you should see PlayStation®Home under the PlayStation™Network icon. If you are stuck on this step, please check out the comprehensive infographic below:
 
 ![PlayStation-Home-How-To-Install](https://user-images.githubusercontent.com/67494727/168465478-979090a9-6080-490f-8841-5ab6f426bf56.png)
 ![PlayStation-Home-How-To-Install-5-6-step](https://user-images.githubusercontent.com/67494727/168465480-e66147fe-fc9b-42b8-a562-a40012428cee.png)
