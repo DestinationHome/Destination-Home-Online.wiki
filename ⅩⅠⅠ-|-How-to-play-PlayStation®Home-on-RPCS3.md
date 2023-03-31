@@ -14,7 +14,7 @@
     - `File > Install Packages/Raps/Edats`. 
      - Find the directory where the file:
 ```
-PlayStation-Home-Online-OFW-EP9000-NPIA00005_00-HOME000000000001-A0187-V0100.pkg
+PlayStation-Home-Online-Beta-2-Phase-[1-12-2023].pkg
 ``` 
 Is located and then click `Open`. After that, you should see the `PKG Decrypted/Installer` dialog box and it will you do you want to install the following package, simply click `Yes`.
 
