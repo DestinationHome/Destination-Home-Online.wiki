@@ -9,3 +9,4 @@ Have any questions about this release? Feel free to contact me at the following 
 
 * My Twitter: [NagatoRevenge](https://twitter.com/NagatoRevenge)
 * My Youtube Channel: [Nagato's Revenge](https://www.youtube.com/channel/UCXgz1g5ET8Un9gax-nGMjMw)
+* My Discord: [Nagato#0938](https://discord.com/users/321065968283418642)
