@@ -82,7 +82,7 @@
 
 ![118725001-58d69980-b7fd-11eb-9134-4bef78ea0d68](https://2708855370-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FBh88rHM89CgIoiWCzo4Y%2Fuploads%2FejXvLhC7VI57edh49oqo%2FScreenshot_26.png?alt=media&token=9008e456-b5e3-4a2c-933a-def22fd006b4)
 
-Now that you are on `https://ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90)` tab.Once you have launched that option you should be redirected to the `PS3 HEN Installer page` which will download a file called `PS3HEN.p3t`
+Now that you are on `https://ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90)` tab. Once you have launched that option you should be redirected to the `PS3 HEN Installer page` which will download a file called `PS3HEN.p3t`
 
 ![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164194-c512cd37-1ede-473d-bf80-1a57684327e3.png)
 
@@ -90,7 +90,7 @@ Now that you are on `https://ps3addict.github.io/` you want to hover over & sele
 
 ![STEP 5](https://user-images.githubusercontent.com/67494727/166164222-60302eac-0e88-4784-b768-28a7a6739142.png)
 
-**11.** The next option that you want to select within the `PS3 HEN Installer page` is `Install HEN` only if you got the `HEN installer initialized successfully message`. Once HEN has been activated you should get an image that states `Welcome to HEN 3.1.0`.
+**11.** The next option that you want to select within the `PS3 HEN Installer page` is `Install HEN` only if you got the `HEN installer initialized successfully message`. Once HEN has been activated you should get an image that states `Welcome to HEN 3.2.0`.
 
 ![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164317-e4899e47-05ba-43d9-8cdc-0b264b4cd4ec.png)
 
@@ -136,8 +136,11 @@ Now that you are on `https://ps3addict.github.io/` you want to hover over & sele
 
 **21.** This step is `vital` for you to access our Home servers, you will need to enter the following information in the DNS options
 
-- **Primary DNS:**
-- **Secondary DNS:** 8.8.8.8
+- **Primary DNS:** `52.86.120.101`
+- **Secondary DNS:** `8.8.8.8`
+
+![Screenshot_2023-03-31_10-18-09](https://user-images.githubusercontent.com/67494727/229264895-67f76224-ae11-43f9-84c8-3aa1fb0ccaf0.png)
+
 
 **22.** On the `MTU Setting` window, select the `Automatic` option.
 
