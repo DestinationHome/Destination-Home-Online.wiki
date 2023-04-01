@@ -6,7 +6,7 @@
 
 <h1 align="center">📑 Destination Home Online Community Code of Conduct</h1>
 
-★ | This section will outline our set regulations as we expect our player base to behave in a courteous on our Destination Home servers. The Destination Home Online Community Code of Conduct document helps establish a safe & compendious environment. Down below here are the following subsections to our established directives.
+★ | This section will outline our set regulations as we expect our player base to behave in a courteous manner on our Destination Home servers. The Destination Home Online Community Code of Conduct document helps establish a safe & compendious environment. Down below here are the following subsections to our established directives.
 :---: | :---
 
 - **1.0.** While accessing the Destination Home Online servers, do not bully, harass, troll, or threaten individuals. As a user accessing our servers at all times you must act in a lawful manner & respect other users. The Destination Home Team is not responsible for the overall behavior of other entities/individuals but please report any situations to our Community Moderators to handle inappropriate behavior on our servers. 
