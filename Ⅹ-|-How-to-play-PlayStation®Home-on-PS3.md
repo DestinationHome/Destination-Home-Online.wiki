@@ -84,7 +84,9 @@
 
 Now that you are on `https://ps3addict.github.io/` you want to hover over & select the following option `Imn7 Auto HEN Installer (HEN 3.2.0 ON HFW 4.90)` tab. Once you have launched that option you should be redirected to the `PS3 HEN Installer page` which will download a file called `PS3HEN.p3t`
 
-![118724992-570cd600-b7fd-11eb-8e7b-c7ea8aa3bc0a](https://user-images.githubusercontent.com/67494727/166164194-c512cd37-1ede-473d-bf80-1a57684327e3.png)
+![Screenshot_2023-04-01_11-29-32](https://user-images.githubusercontent.com/67494727/229299219-1611f365-049d-4829-88a5-620b57625610.png)
+
+![Screenshot_2023-04-01_11-36-07](https://user-images.githubusercontent.com/67494727/229299377-fd06ae15-1c57-421f-847f-6193f1650a37.png)
 
 **10.** Once the `PS3HEN.p3t` file has been downloaded, within the `PS3 HEN Installer page` select the option that states `Initialize HEN installer` once the process has initialized you should see a green message stating that the HEN installer initialized successfully.
 
