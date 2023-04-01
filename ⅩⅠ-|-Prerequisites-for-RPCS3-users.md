@@ -76,18 +76,21 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 </p>
 
 <p align="center">
-  <img src="">
+  <img src="https://user-images.githubusercontent.com/67494727/168225780-2ed1b441-36c6-4fd2-b912-75e6ed091206.png">
 </p>
 
 
 ⚠️| Please be sure to not give out your unique RPCN token as this information is private. From the last image where you see my email, RPCN token request is a **fake** token, along with a fictitious `NPID`. This sample is for tutorial/documentation purposes.
 :---: | :---
 
-**6.** Lastly, you should copy & paste your `RPCN Token` in the `Token` field and then click `Save` to save your RPCN configuration. 
+**6.** Lastly, you should copy & paste your `RPCN Token` in the `Token` field within the `RPCN: Username` Dialog Box and then click `Ok` to save your changes. In my example, I used my sample/fictitious token with the ID `1111111111111111` which is just for documentation needs. However, you should have a valid token that is needed to connect to RPCN servers & Home. The final step is
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/168227057-c720d9e3-6872-4f54-bf82-a2779916b5f8.png">
-</p>
+![RPCN Username Enter Token](https://user-images.githubusercontent.com/67494727/229275289-f840e98d-99f0-4eb3-ae28-0022ab835fff.png)
+
+**7.** The final step is to verify that your account is connected to RPCN services! To do this simply, within the `RPCN: Account` dialog box you will need to select the `Test Account` option. It will take 5-10 seconds to verify if your account is fully authenticated. If you have followed all directions correctly you should see a message that states `Your account is valid`.
+
+![Validd](https://user-images.githubusercontent.com/67494727/229275756-941f0781-fbd6-4a14-a52f-2b27d684d6b7.png)
+
 
 # Recommend Configuration Settings for PlayStation Home on RPCS3:
 
