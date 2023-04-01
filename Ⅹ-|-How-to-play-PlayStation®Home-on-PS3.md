@@ -15,9 +15,9 @@
 
 <h1 align="center">Without further ado, let's get back 🏠</h1>
 
-**1.** Download the latest [PlayStation®Home 1.86 OFW patched PKG file]() and download it to any file directory on your computer.
+**1.** Download the latest [**PlayStation®Home 1.86 OFW patched PKG file**](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/PlayStation-Home-Online-Beta-2-Phase-.1-12-2023.pkg) and download it to any file directory on your computer.
 
-**2.** Download and install the [latest version of Hybrid Firmware](https://mega.nz/file/PVRWULBQ#YMRfhIn6owEzXYTHZR4l_hiiRKr7BvtJWfWbO-IcEDw) "HFW" which is 4.90.1 `As of 3/30/2023`.
+**2.** Download and install the [**latest version of Hybrid Firmware**](https://mega.nz/file/PVRWULBQ#YMRfhIn6owEzXYTHZR4l_hiiRKr7BvtJWfWbO-IcEDw) "HFW" which is 4.90.1 `As of 3/30/2023`.
 
   ```
    MD5 Hash for 4.90.1 HFW: 5eaef6cf25b6c319228de713b270e464
@@ -28,7 +28,7 @@
  
 **3.** The third step is to format your USB to `FAT32` with either Windows File Explorer or [Rufus](https://rufus.ie/en/). If your USB is already on `FAT32` you can skip this step. You can use this video [here](https://www.youtube.com/watch?v=Wg1aVe-PxT0), if you need a visual representation of how to correctly format your USB to FAT32 or you can use my [HEN tutorial](https://youtu.be/oJWhmBwlCcQ).
 
-**4.** The fourth step is to drag the PlayStation®Home 1.86 OFW patched PKG file to the `root` of your USB device. Down below here is a graphic for your review:
+**4.** The fourth step is to drag the PlayStation®Home 1.86 OFW Patched PKG [file](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/PlayStation-Home-Online-Beta-2-Phase-.1-12-2023.pkg) to the `root` of your USB device. Down below here is a graphic for your review:
 
 ![Screenshot_23](https://user-images.githubusercontent.com/67494727/229220170-10c4bf1f-3fe5-4262-bd91-ec06d28babf3.png)
 
@@ -104,7 +104,7 @@ Now that you are on `https://ps3addict.github.io/` you want to hover over & sele
 
 ![enable hennnnnnnnnnnnnnnnnn](https://user-images.githubusercontent.com/67494727/166165237-d04cc33e-ff4a-4ecc-a39e-8fb3343a860c.png)
 
-**14.** Now that you have successfully installed HFW/HEN onto your device and you’ve just restarted your console, please connect your USB drive to the `right-most` USB slot (the one that is closest to your BluRay drive). Considering that you already have the PlayStation®Home 1.86 OFW patched PKG file on the `root` of your USB, please go to the `★ Enable HEN` option to launch the payload to allow you to run Homebrew. Once you get the HEN notification enabled you can now exit the browser.
+**14.** Now that you have successfully installed HFW/HEN onto your device and you’ve just restarted your console, please connect your USB drive to the `right-most` USB slot (the one that is closest to your BluRay drive). Considering that you already have the PlayStation®Home 1.86 OFW Patched PKG file on the `root` of your USB, please go to the `★ Enable HEN` option to launch the payload to allow you to run Homebrew. Once you get the HEN notification enabled you can now exit the browser.
 
 ⚠️ | Once again be sure that you are not connected to PlayStation®Network while utilizing any sort of Homebrew or you are at risk of getting your console banned.
 :---: | :---
