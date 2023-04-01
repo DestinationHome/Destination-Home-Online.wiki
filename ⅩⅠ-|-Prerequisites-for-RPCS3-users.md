@@ -1,6 +1,6 @@
 # This wiki page will detail users on every prerequisite/requirement before accessing Home online for the RPCS3 client.
 
-ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client** as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. 
+ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our [**custom client**]() as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. 
 :---: | :---
 
 ![Screenshot_1](https://user-images.githubusercontent.com/67494727/168122397-b0ecaeb9-1651-4743-bfac-349ec54e85e3.png)
@@ -51,28 +51,28 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
   <img src="https://user-images.githubusercontent.com/67494727/229267785-7d131815-4d34-4cf3-b3fc-c62a828008ea.png">
 </p>
 
-**3.** Now for the next process, you will see the `RPCN: Account` dialog box. The first step is to ensure that the `Server` option has been set to `Official RPCN Server`. Next, you will need to move forward and click the `Create Account` option.
+**3.** Now for the next process, you will see the `RPCN: Account` dialog box. The first step is to ensure that the `Server` option has been set to `Official RPCN Server`. Next, you will need to move forward and click the `Create Account` option. After that, you will need to create your unique user `Username`. In this example I have used this **ID** `Nagato-DH-Beta-2` for this tutorial, which will be showcased in the graphic below.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/229269570-fc2ca77b-bc00-496c-a3df-3c201e7b733e.png">
+  <img src="https://user-images.githubusercontent.com/67494727/229270893-7c2bfdc4-39cc-404f-acb7-ad0bd6a9d00d.png">
 </p>
 
-**4.** Once you have created your `NPID` username, you will need to set a unique password for your account. Be sure to **remember your custom password** because as I am writing this guide there is no method for resetting your password. I recommend documenting your username & password in a safe place.
+**4.** Once you have created your `NPID` username, you will need to set a unique password for your account. Be sure to **remember your custom password** because as I am writing this guide there is no method for resetting your password. **I recommend documenting your username & password in a safe place**.
 
-- Click `Set Password` and then type your `custom password` for your account. 
+- In the `RPCN: Password` dialog box you will see an entry field labeled `Enter your password:`. Once you have entered your unique password, you will need to scroll down to the second entry field labeled `Enter your password a second time:` to re-enter the password for confirmation.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/168219848-29614390-6d63-4f80-819e-f9c07e3a6100.png">
+  <img src="https://user-images.githubusercontent.com/67494727/229272056-e52794cc-4158-4f7a-a19d-4a43b472142c.png">
 </p>
 
-**5.** After you created your **custom password** for your account, click `Create Account` and then you will be prompted to enter your **email address**. Once you have typed in your email address & press `Ok`. Next, you should check your email as you should receive your **RPCN token**.
+**5.** After you created your **custom password** for your account, click `Ok` and then you will be prompted to enter your **email address** within the `RPCN: Email` dialog box. Once you have typed in your email address in the first & second entry fields, you can press `Ok`. After submitting your email address, you will need to confirm in the `RPCN: Account Creation` dialog box that your email is correct. Next, you should check your email as you should receive your **RPCN token**.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/168220719-1ff3c58a-46a6-42e7-8336-108e3a7ea929.png">
+  <img src="https://user-images.githubusercontent.com/67494727/229273240-120da9e6-11f5-4047-aa12-a89752c37ceb.png">
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/168225780-2ed1b441-36c6-4fd2-b912-75e6ed091206.png">
+  <img src="https://user-images.githubusercontent.com/67494727/229273381-4daa32a0-9974-499c-880b-50f0407067d6.png">
 </p>
 
 
