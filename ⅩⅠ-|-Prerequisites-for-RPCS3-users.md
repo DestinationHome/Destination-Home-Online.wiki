@@ -3,6 +3,10 @@
 ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client**as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. Futhermore our latest iteration of our client for Closed Beta 2 has PlayStation Home already preloaded along with general fixes e.g., `MLAA Patch` `Enabled Keyboard functionality` `DNS Pre-enabled` [**libvdec.sprx**](https://github.com/RPCS3/rpcs3/issues/11751).
 :---: | :---
 
+ℹ️ | Windows users can skip all prerequisites if they use the preconfigured [package]() `DH_CB2_RPCS3.zip`.
+:---: | :---
+
+
 ![Screenshot_1](https://user-images.githubusercontent.com/67494727/168122397-b0ecaeb9-1651-4743-bfac-349ec54e85e3.png)
 
 # RPCS3 QuickStart Page:
@@ -105,13 +109,13 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 
 **2.** After the `CPU` settings are open you will need to set your **CPU Configuration** as such:
 
-- **PPU Decoder:** Recompiler (LLVM)
-- **SPU Decoder:** Recompiler (LLVM)
-- **SPU XFloat Accuracy:** Approximate XFloat
-- **Additional Settings:** Leave unchecked.
-- **TSX Instructions:** Leave blank.
-- **SPU Block Size:** Safe
-- **Preferred SPU Threads:** Auto
+- **PPU Decoder:** `Recompiler (LLVM)`
+- **SPU Decoder:** `Recompiler (LLVM)`
+- **SPU XFloat Accuracy:** `Approximate XFloat`
+- **Additional Settings:** `Leave unchecked.`
+- **TSX Instructions:** `Leave blank.`
+- **SPU Block Size:** `Safe`
+- **Preferred SPU Threads:** `Auto`
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/67494727/168230238-d63574ff-7b6d-4a05-aa2e-f03cad369a29.png">
@@ -126,22 +130,22 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 :loudspeaker: | Note the following GPU settings are just the minimum requirements. If your hardware is more than capable of running above the recommended RPCS3 quick-start settings, you are free to upscale PlayStation®Home, which I highly recommend. 
 :---: | :---
 
-- **Renderer:** Vulkan 
+- **Renderer:** `Vulkan` 
 - **Graphics Device:** Select your dedicated GPU | In my case, I will be selecting my Graphic Device as `NVIDIA GeForce RTX 3050 Ti Laptop GPU`
-- **Aspect Ratio:** 16:9
-- **Framelimit:** Auto
-- **Anisotropic Filter:** Auto
-- **Framelimit:** Auto
-- **Anti-Aliasing:** Auto
-- **ZCULL Accuracy:** Approximate (Fast)
-- **Default Resolution:** 1280x720 (Recommended)
-- **Resolution Scale (Disable Strict Mode):** 100% Default
-- **Resolution Scale Threshold:** 24x24
-- **Upscaling:** Enable FRS Upscaling
-- **RCAS Sharpening Strength:** 50% (Default)
-- **Shader Mode:** Async (multi threaded)
-- **Number of Shader Compiler Threads:** Auto
-- **Additional Settings:** Asynchronous Texture Streaming
+- **Aspect Ratio:** `16:9`
+- **Framelimit:** `Auto`
+- **Anisotropic Filter:** `x16`
+- **Framelimit:** `Auto`
+- **Anti-Aliasing:** `Auto`
+- **ZCULL Accuracy:** `Approximate (Fast)`
+- **Default Resolution:** `1280x720 (Recommended)`
+- **Resolution Scale (Disable Strict Mode):** `1080p`
+- **Resolution Scale Threshold:** `24x24`
+- **Upscaling:** `Enable FRS Upscaling`
+- **RCAS Sharpening Strength:** `50% (Default)`
+- **Shader Mode:** `Async (multi-threaded)`
+- **Number of Shader Compiler Threads:** `Auto`
+- **Additional Settings:** `Asynchronous Texture Streaming`
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/67494727/168232838-f30ef629-9943-48f5-9c98-f1cf0e101453.png">
@@ -152,15 +156,15 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 
 **3.** Next switch to the `Audio` tab, and set your settings as follows:
 
-- **Audio Out**: Cubeb
-- **Audio Channels:** Downmix to Stereo
+- **Audio Out**: `Cubeb`
+- **Audio Channels:** `Downmix to Stereo`
 - **Audio Settings:** Leave the following option unchecked `Convert to 16-bit`  
-- **Music Handler:** Qt
-- **Microphone Type:** Disabled
-- **Audi Provider:** CellAudio
-- **Master:** 100%
+- **Music Handler:** `Qt`
+- **Microphone Type:** `Disabled`
+- **Audi Provider:** `CellAudio`
+- **Master:** `100%`
 - **Buffering:** `Enable Buffering`| Make sure this option is checked.
-- **Audio Buffer Duration:** 100 ms
+- **Audio Buffer Duration:** `100 ms`
 - **Enable Time Stretching:** Leave the following option unchecked `Enable Time Stretching` 
 
 <p align="center">
@@ -172,17 +176,17 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 ✅ | After setting your settings as showcased in the image above, be sure to click Apply to save your configuration.
 :---: | :---
 
-- **Keyboard Handler**: Basic
-- **Mouse Handler**: Basic
-- **Move Handler**: Null
-- **Pad Handler Mode**: Single-threaded
-- **Camera Input**: Unknown
-- **Camera Handler**: Null
-- **Camera**: Default
-- **Camera Flip**: No
-- **Buzz! emulated controller**: Null (use real Buzzers)
-- **DJ Hero emulated turntable**: Null
-- **Guitar Hero Live emulated guitar**: Null
+- **Keyboard Handler**: `Basic`
+- **Mouse Handler**: `Basic`
+- **Move Handler**: `Null`
+- **Pad Handler Mode**: `Single-threaded`
+- **Camera Input**: `Unknown`
+- **Camera Handler**: `Null`
+- **Camera**: `Default`
+- **Camera Flip**: `No`
+- **Buzz! emulated controller**: `Null` (use real Buzzers)
+- **DJ Hero emulated turntable**: `Null`
+- **Guitar Hero Live emulated guitar**: `Null`
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/67494727/168244376-fb447603-592e-4ee4-8324-79175c86d12e.png">
@@ -193,12 +197,12 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 :loudspeaker: | Note for this setting window, this should be depending on your own preferences. For instance, if you speak another language please choose your native language. 
 :---: | :---
 
-- **Keyboard Handler**: English (US)
-- **Keyboard Handler**: America
-- **Keyboard Handler**: Enter with cross
+- **Keyboard Handler**: `English (US)`
+- **Keyboard Handler**: `America`
+- **Keyboard Handler**: `Enter with cross`
 - **Disc cache**: Leave the following option unchecked `Clear cache automatically`  
-- **Keyboard Handler**: English keyboard (US standard)
-- **Console Time**: Set to Now | This will choose the current time & date, which is important since some minigames use the internal timeclock from the PS3.
+- **Keyboard Handler**: `English keyboard (US standard)`
+- **Console Time**: `Set to Now` | This will choose the current time & date, which is important since some minigames use the internal timeclock from the PS3.
 - **Homebrew**: Leave the following option unchecked `Enable /host_root/`  
 
 <p align="center">
@@ -213,7 +217,7 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 - **Network Status**: Connected
 - **DNS**: `52.86.120.101`
 - **PSN Status:** `RPCN`
-- **IP/Hosts switches:** Leave this option blank.
+- **IP/Hosts switches:** Must be blank.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/67494727/168255607-31abfcf8-4cb2-4a2e-bbac-da629e186201.png">
@@ -221,7 +225,7 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 
 **7.** Next switch to the `Advanced` tab, and set your settings as follows:
 
-- **Firmware Libraries**: Enable | libvdec.sprx (This fixes videos that use to display distorted visuals).
+- **Firmware Libraries**: Enable | `libvdec.sprx` (This fixes videos that use to display distorted visuals).
 
 ![libvdec sprx-video-fixed](https://user-images.githubusercontent.com/67494727/168256990-cd772633-de53-425b-8398-4cd804a135eb.png)
 
