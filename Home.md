@@ -30,7 +30,7 @@
 ★ | Welcome to the official guide on how users can re-experience [PlayStation®Home](https://en.wikipedia.org/wiki/PlayStation_Home) online on the original PS3 &amp; [RPCS3](https://rpcs3.net/). To stay up to date on the project please follow our Discussions page on our [Github](https://github.com/DestinationHome/Destination-Home-Online/discussions), as our Community Manager will post the latest news in regards to new Home updates.
 :---: | :---
 
-🌐 | Destination Home Public DNS Setting: *Soon to be announced*.
+🌐 | Destination Home Public DNS Setting: 52.86.120.101
 :---: | :---
 
 ![PlayStationÂ®Home_11](https://user-images.githubusercontent.com/67494727/166852276-faee16f7-3c1a-47a5-99a7-7e3576867c9b.png)
