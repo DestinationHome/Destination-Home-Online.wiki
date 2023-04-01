@@ -1,6 +1,6 @@
 # This wiki page will detail users on every prerequisite/requirement before accessing Home online for the RPCS3 client.
 
-ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client**as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. 
+ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client**as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. Futhermore our latest iteration of our client for Closed Beta 2 has PlayStation Home already preloaded along with general fixes e.g., `MLAA Patch` `Enabled Keyboard functionality` `DNS Pre-enabled` [**libvdec.sprx**](https://github.com/RPCS3/rpcs3/issues/11751).
 :---: | :---
 
 ![Screenshot_1](https://user-images.githubusercontent.com/67494727/168122397-b0ecaeb9-1651-4743-bfac-349ec54e85e3.png)
