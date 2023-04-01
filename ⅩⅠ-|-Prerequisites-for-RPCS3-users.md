@@ -1,6 +1,6 @@
 # This wiki page will detail users on every prerequisite/requirement before accessing Home online for the RPCS3 client.
 
-ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our [**custom client**]() as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. 
+ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client**as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. 
 :---: | :---
 
 ![Screenshot_1](https://user-images.githubusercontent.com/67494727/168122397-b0ecaeb9-1651-4743-bfac-349ec54e85e3.png)
@@ -72,7 +72,11 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/229273381-4daa32a0-9974-499c-880b-50f0407067d6.png">
+  <img src="https://user-images.githubusercontent.com/67494727/229274148-dacf0472-9d95-4852-abfe-c385355eaf0f.png">
+</p>
+
+<p align="center">
+  <img src="">
 </p>
 
 
