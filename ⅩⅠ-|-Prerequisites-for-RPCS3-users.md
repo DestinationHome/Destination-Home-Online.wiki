@@ -19,14 +19,14 @@
 
 # How to install firmware on RPCS3:
 
-ℹ️ | This section will detail how to install the latest firmware on RPCS3. As of creating this page on `5/13/2022` the latest PlayStation 3 System Software is version [4.89](http://dus01.ps3.update.playstation.net/update/ps3/image/us/2022_0510_95307e1b51d3bcc33a274db91488d29f/PS3UPDAT.PUP). 
+ℹ️ | This section will detail how to install the latest firmware on RPCS3. As of creating this page on `5/13/2022` the latest PlayStation 3 System Software is version [4.90](http://dus01.ps3.update.playstation.net/update/ps3/image/us/2022_0510_95307e1b51d3bcc33a274db91488d29f/PS3UPDAT.PUP). 
 :---: | :---
 
 ```
-MD5 Hash for Version 4.89: 95307e1b51d3bcc33a274db91488d29f
+MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 ```
 
-**1.** Assuming you've downloaded the latest PlayStation 3 System Software version which is `4.89` as of `5/17/2022`. Navigate to the file directory where you have downloaded the `PS3UPDATE.PUP` as you will need to remember this location for **Step 2**.
+**1.** Assuming you've downloaded the latest PlayStation 3 System Software version which is `4.90` as of `4/1/2023`. Navigate to the file directory where you have downloaded the `PS3UPDATE.PUP` as you will need to remember this location for **Step 2**.
 
 **2.** Ensure that you have the custom RPCS3 client booted up on your PC. Next, you want to go to `File > Install Firmware` which will ask you to navigate to the directory where you have downloaded the `PS3UPDAT.PUP` file. Once you have selected the `PS3UPDAT.PUP` file from your given directory in the Windows Explorer File System menu click `Open` to install the PS3 firmware on your RPCS3 environment. Down below here are pictures representing the following steps:
 
@@ -45,16 +45,16 @@ MD5 Hash for Version 4.89: 95307e1b51d3bcc33a274db91488d29f
 
 **1.** Ensure that you are utilizing our latest RPCS3 [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) for PlayStation®Home. 
 
-**2.** Next, you will need to navigate to the following setting `Configuration > RPCN > Account`. After being in the `RPCN: Configuration window` you want to ensure that your `Host:` value is set to the following address `np.rpcs3.net`
+**2.** Next, you will need to navigate to the following setting `Configuration > RPCN > Account`. 
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/168214198-fdff339e-c91c-4899-bb0a-da2ba4f3b002.png">
+  <img src="https://user-images.githubusercontent.com/67494727/229267785-7d131815-4d34-4cf3-b3fc-c62a828008ea.png">
 </p>
 
-**3.** Now for the next process, you will want to create your unique `NPID` username. For instance, my name is `Nagato` in this field. Be sure to remember your username.
+**3.** Now for the next process, you will see the `RPCN: Account` dialog box. The first step is to ensure that the `Server` option has been set to `Official RPCN Server`. Next, you will need to move forward and click the `Create Account` option.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/67494727/168214963-5f699513-a4a4-4f0b-b6b4-16e774f8c023.png">
+  <img src="https://user-images.githubusercontent.com/67494727/229269570-fc2ca77b-bc00-496c-a3df-3c201e7b733e.png">
 </p>
 
 **4.** Once you have created your `NPID` username, you will need to set a unique password for your account. Be sure to **remember your custom password** because as I am writing this guide there is no method for resetting your password. I recommend documenting your username & password in a safe place.
@@ -204,8 +204,8 @@ MD5 Hash for Version 4.89: 95307e1b51d3bcc33a274db91488d29f
 :---: | :---
 
 - **Network Status**: Connected
-- **DNS**: To be announced.
-- **PSN Status:** RPCN 
+- **DNS**: `52.86.120.101`
+- **PSN Status:** `RPCN`
 - **IP/Hosts switches:** Leave this option blank.
 
 <p align="center">
