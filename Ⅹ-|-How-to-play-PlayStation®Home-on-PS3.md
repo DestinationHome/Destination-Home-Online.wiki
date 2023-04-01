@@ -167,3 +167,8 @@ PS3/UPDATE/PS3UPDAT.PUP
 ```
 
 Then go to `System Update` > `Update via Storage Media`. Next, follow the on-screen prompt to complete the update. Once your system has successfully updated, you will still be able to PlayStation®Home normal.
+
+![Screenshot_2023-04-01_00-55-45](https://user-images.githubusercontent.com/67494727/229275968-cd272a7a-c6d2-44b6-84c9-a43ac7fc9cd0.png)
+
+
+
