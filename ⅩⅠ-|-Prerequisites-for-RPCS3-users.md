@@ -55,7 +55,7 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
   <img src="https://user-images.githubusercontent.com/67494727/229267785-7d131815-4d34-4cf3-b3fc-c62a828008ea.png">
 </p>
 
-**3.** Now for the next process, you will see the `RPCN: Account` dialog box. The first step is to ensure that the `Server` option has been set to `Official RPCN Server`. Next, you will need to move forward and click the `Create Account` option. After that, you will need to create your unique user `Username`. In this example I have used this **ID** `Nagato-DH-Beta-2` for this tutorial, which will be showcased in the graphic below.
+**3.** Now for the next process, you will see the `RPCN: Account` dialog box. The first step is to ensure that the `Server` option has been set to `Official RPCN Server`. Next, you will need to move forward and click the `Create Account` option. After that, you will need to create your unique user `Username`. In this example, I have used this **ID** `Nagato-DH-Beta-2` for this tutorial, which will be showcased in the graphic below.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/67494727/229270893-7c2bfdc4-39cc-404f-acb7-ad0bd6a9d00d.png">
@@ -235,7 +235,7 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 :arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the patch [here](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/patch.yml). If you are interested to see the contents/code of this patch you can check it out our Gist [repo](https://gist.githubusercontent.com/I-Knight-I/70f1a297ae1c23d09f2d1356a6eb7d9d/raw/b679ce21b5d9d4ee374f57b63ff56df56e1c16c3/patch.yml). 
 :---: | :---
   
-**1.** After you have downloaded our official `patch.yml` file that has been provided to you in this guide and our [releases]() page. Ensure that your RPCS3 client is **active**.
+**1.** After you have downloaded our official `patch.yml` file that has been provided to you in this guide and our [releases](https://github.com/DestinationHome/Destination-Home-Online/releases/tag/V1.00) page. Ensure that your RPCS3 client is **active**.
 
 **2.** In the `root` of your RPCS3 folder, you want to create a folder called `patches` if it's not already in your directory.
 
