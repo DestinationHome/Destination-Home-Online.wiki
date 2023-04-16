@@ -10,7 +10,7 @@
 
 # Downloading the Closed Beta 2 RPCS3 Destination Home Build:
 
-**1.** **Windows** users can found the latest version of our RPCS3 client [here](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/DH_CB2_RPCS3.zip). Once you have downloaded your client to any file directory on your PC, you will need to extract it to execute the `RPCS3.exe` file. In this example, you can see from the graphic below that I've downloaded my file to the following directory: 
+**1.** **Windows** users can find the latest version of our RPCS3 client [here](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/DH_CB2_RPCS3.zip). Once you have downloaded your client to any file directory on your PC, you will need to extract it to execute the `RPCS3.exe` file. In this example, you can see from the graphic below that I've downloaded my file to the following directory: 
 
 - `C:\Users\Calde\OneDrive\Desktop\DH_CB2_RPCS3`
 
