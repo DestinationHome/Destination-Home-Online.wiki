@@ -18,7 +18,7 @@
 
 - The next step you will need to do is `right-click` over the `DH_CB2_RPCS3.zip` and click the `Extract All` option in the Windows Setting Pane. You will see the `Extract Compressed (Zipped) Folders` dialog box where you will be prompted to extract the file anyway on your PC. In my case I've used the following path: 
    
-   - `C:\Users\Calde\OneDrive\Desktop\DH_CB2_RPCS3\DH_CB2_RPCS3`
+   - `C:\Users\Calde\Desktop\DH_CB2_RPCS3\DH_CB2_RPCS3`
 
 - Lastly, you will want to click the `Extract` button.
 
