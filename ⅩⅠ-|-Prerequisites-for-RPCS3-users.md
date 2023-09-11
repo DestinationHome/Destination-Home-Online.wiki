@@ -43,7 +43,7 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 ℹ️ | RPCN is an open-source server that emulates P2P match-matching done on the PS3. RPCN can also be used to communicate with private servers for games that require a dedicated server for multi-player features. In this regard, games that require a custom server will not work unless a fan-made private server is created. This information was sourced from the official RPCS3/RPCN [wiki](https://wiki.rpcs3.net/index.php?title=Help:Netplay#Supported_titles).
 :---: | :---
 
-**1.** Ensure that you are utilizing our latest RPCS3 [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) for PlayStation®Home. 
+**1.** Ensure that you are utilizing our latest RPCS3 [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases/latest) for PlayStation®Home. 
 
 **2.** Next, you will need to navigate to the following setting `Configuration > RPCN > Account`. 
 
@@ -231,7 +231,7 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 
 # PlayStation Home 1.87 Patch for MLAA:
 
-:arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the `imported_patch.yml` [here](https://github.com/DestinationHome/Destination-Home-Online/releases/latest)
+:arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the `imported_patch.yml` [here](https://github.com/DestinationHome/Destination-Home-Online/releases/latest/download/imported_patch.yml)
 :---: | :---
   
 **1.** After you have downloaded our official `imported_patch.yml` file that has been provided to you in this guide and our [releases](https://github.com/DestinationHome/Destination-Home-Online/releases/latest) page. Ensure that your RPCS3 client is **active**.
