@@ -1,11 +1,7 @@
 # This wiki page will detail users on every prerequisite/requirement before accessing Home online for the RPCS3 client.
 
-ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client**as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases) has implemented new functions in order for online to work as intended for the end-user. Futhermore our latest iteration of our client for Closed Beta 2 has PlayStation Home already preloaded along with general fixes e.g., `MLAA Patch` `Enabled Keyboard functionality` `DNS Pre-enabled` [**libvdec.sprx**](https://github.com/RPCS3/rpcs3/issues/11751).
+ℹ️ | In order to play PlayStation®Home on RPCS3, you will need to utilize our **custom client** as we have made critical changes that are not in the core RPCS3 build. Our [custom client](https://github.com/DestinationHome/Destination-Home-Online/releases/latest) has implemented new functions in order for online to work as intended for the end-user. Furthermore, the Windows build of our client has PlayStation Home already preloaded along with pre-applied general fixes e.g., `MLAA Patch` `Enabled Keyboard functionality` `DNS Pre-enabled` [**libvdec.sprx**](https://github.com/RPCS3/rpcs3/issues/11751).
 :---: | :---
-
-ℹ️ | Windows users can skip all prerequisites if they use the preconfigured [package](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/DH_CB2_RPCS3.zip) `DH_CB2_RPCS3.zip`.
-:---: | :---
-
 
 ![Screenshot_1](https://user-images.githubusercontent.com/67494727/168122397-b0ecaeb9-1651-4743-bfac-349ec54e85e3.png)
 
@@ -99,6 +95,9 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 # Recommend Configuration Settings for PlayStation Home on RPCS3:
 
  ℹ️ | In the next segment, we will focus on how to set all of the necessary/recommend settings to run Home in a stable environment. If you want to know RPCS3's recommended PC specifications to run RPCS3 please refer back to their [quick-start guide](https://rpcs3.net/quickstart).
+:---: | :---
+
+ℹ️ | Windows users can skip this section if they use the preconfigured [package](https://github.com/DestinationHome/Destination-Home-Online/releases/latest) `DH_RPCS3-Windows.zip`.
 :---: | :---
 
 **1.** The first thing we need to do is open up the `Configuration` tab and navigate to the following option: `Configuration > CPU`
@@ -232,16 +231,16 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 
 # PlayStation Home 1.87 Patch for MLAA:
 
-:arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the patch [here](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/patch.yml). If you are interested to see the contents/code of this patch you can check it out our Gist [repo](https://gist.githubusercontent.com/I-Knight-I/70f1a297ae1c23d09f2d1356a6eb7d9d/raw/b679ce21b5d9d4ee374f57b63ff56df56e1c16c3/patch.yml). 
+:arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the `imported_patch.yml` [here](https://github.com/DestinationHome/Destination-Home-Online/releases/latest). If you are interested to see the contents/code of this patch you can check it out our Gist [repo](https://gist.githubusercontent.com/I-Knight-I/70f1a297ae1c23d09f2d1356a6eb7d9d/raw/b679ce21b5d9d4ee374f57b63ff56df56e1c16c3/patch.yml). 
 :---: | :---
   
-**1.** After you have downloaded our official `patch.yml` file that has been provided to you in this guide and our [releases](https://github.com/DestinationHome/Destination-Home-Online/releases/tag/V1.00) page. Ensure that your RPCS3 client is **active**.
+**1.** After you have downloaded our official `imported_patch.yml` file that has been provided to you in this guide and our [releases](https://github.com/DestinationHome/Destination-Home-Online/releases/latest) page. Ensure that your RPCS3 client is **active**.
 
 **2.** In the `root` of your RPCS3 folder, you want to create a folder called `patches` if it's not already in your directory.
 
 ![patches-root-folder](https://user-images.githubusercontent.com/67494727/168447484-5ddf084e-eac2-4168-9b10-d16d534d1fda.png)
 
-**3.** In RPCS3, go to `Manage > Game Patches`. After waiting for a few moments, you should see the **Update Dialog? dialog box**. It will ask you **Do you want to update?** click `No` to not update patches. Next in the search bar type `PlayStation:Home` and then find `PlayStation: Home > NPIA00005 v.01.87 > Tick the checkbox for Disable MLAA > Apply > Save`. If you are stuck on this step please refer to the [video](https://youtu.be/_zBbcoffPCQ) as a supplemental resource. Alternatively, you can click on the thumbnail below which will take you to the guide as well. 
+**3.** In RPCS3, go to `Manage > Game Patches`. After waiting for a few moments, you should see the **Update Dialog? dialog box**. It will ask you **Do you want to update?** click `Yes` to update patches. Next in the search bar type `PlayStation:Home` and then find `PlayStation: Home > NPIA00005 v.01.87 > Tick the checkbox for Disable MLAA > Apply > Save`. If you are stuck on this step please refer to the [video](https://youtu.be/_zBbcoffPCQ) as a supplemental resource. Alternatively, you can click on the thumbnail below which will take you to the guide as well. 
 
 [![Watch the video](https://user-images.githubusercontent.com/67494727/168450433-5fe546f1-da6e-4889-af6c-6917b1d3b335.png)](https://youtu.be/_zBbcoffPCQ)
 
