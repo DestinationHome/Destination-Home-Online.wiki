@@ -2,33 +2,33 @@
 
 ![PlayStationÂ®Home](https://user-images.githubusercontent.com/67494727/166852949-556d4666-f23e-4eed-b548-4ed123156bf0.png)
 
-⚠️| Assuming that you did follow ALL of the [prerequisites](https://github.com/DestinationHome/Destination-Home-Online/wiki/%E2%85%A9%E2%85%A0-%7C-Prerequisites-for-RPCS3-users) as stated in this wiki resource. You are ready to download the custom PlayStation®Home Online package [client](https://github.com/DestinationHome/Destination-Home-Online/releases/tag/V1.00). If you have NOT completed all prerequisites you will experience either critical issues/bugs that will not allow you to play on our online services. 
+⚠️| Assuming that you did follow ALL of the [prerequisites](https://github.com/DestinationHome/Destination-Home-Online/wiki/%E2%85%A9%E2%85%A0-%7C-Prerequisites-for-RPCS3-users) as stated in this wiki resource. You are ready to download the custom PlayStation®Home Online package [client](https://github.com/DestinationHome/Destination-Home-Online/releases/latest). If you have NOT completed all prerequisites you will likely experience critical issues/bugs that will not allow you to play on our online services. 
 :---: | :---
 
-ℹ️ | Windows users can skip all prerequisites if they use the preconfigured [package](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/DH_CB2_RPCS3.zip) `DH_CB2_RPCS3.zip`. We also have preconfigured releases for [Linux](https://github.com/DestinationHome/Destination-Home-Online/wiki/%E2%85%A9%E2%85%A0%E2%85%A0.2-%7C-How-to-play-PlayStation%C2%AEHome-on-Linux!) & [macOS](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.03/DH_CB2_RPCS3-macOS.zip) users, for more information about our other clients please check out our official **[release](https://github.com/DestinationHome/Destination-Home-Online/releases)** page. 
+ℹ️ | Windows users can skip all prerequisites if they use the preconfigured package. We also have releases for Linux & macOS users though these builds will require configuration. For more information about our other clients please check out our official **[release](https://github.com/DestinationHome/Destination-Home-Online/releases/latest)** page. 
 :---: | :---
 
-# Downloading the Closed Beta 2 RPCS3 Destination Home Build:
+# Downloading the Destination Home RPCS3 build:
 
-**1.** **Windows** users can find the latest version of our RPCS3 client [here](https://github.com/DestinationHome/Destination-Home-Online/releases/download/V1.00/DH_CB2_RPCS3.zip). Once you have downloaded your client to any file directory on your PC, you will need to extract it to execute the `RPCS3.exe` file. In this example, you can see from the graphic below that I've downloaded my file to the following directory: 
+**1.** **Windows** users can find the latest version of our RPCS3 client [here](https://github.com/DestinationHome/Destination-Home-Online/releases/latest). Once you have downloaded your client to any file directory on your PC, you will need to extract it to execute the `RPCS3.exe` file. In this example, you can see from the graphic below that I've downloaded my file to the following directory: 
 
-- `C:\Users\Calde\OneDrive\Desktop\DH_CB2_RPCS3`
+- `C:\Users\Calde\Desktop\DH_RPCS3`
 
-![DH_CB2_RPCS3 extract](https://user-images.githubusercontent.com/67494727/229301823-d1a3b784-45b6-48f2-9afe-7a2265c75ce5.png)
+![DH_RPCS3 extract](https://user-images.githubusercontent.com/67494727/229301823-d1a3b784-45b6-48f2-9afe-7a2265c75ce5.png)
 
-- The next step you will need to do is `right-click` over the `DH_CB2_RPCS3.zip` and click the `Extract All` option in the Windows Setting Pane. You will see the `Extract Compressed (Zipped) Folders` dialog box where you will be prompted to extract the file anyway on your PC. In my case I've used the following path: 
+- The next step you will need to do is `right-click` over the `DH_RPCS3.zip` and click the `Extract All` option in the Windows Setting Pane. You will see the `Extract Compressed (Zipped) Folders` dialog box where you will be prompted to extract the file anyway on your PC. In my case I've used the following path: 
    
-   - `C:\Users\Calde\Desktop\DH_CB2_RPCS3\DH_CB2_RPCS3`
+   - `C:\Users\Calde\Desktop\DH_RPCS3\DH_RPCS3`
 
 - Lastly, you will want to click the `Extract` button.
 
 ![Extract a Path](https://user-images.githubusercontent.com/67494727/229302298-75837d24-4227-4f35-8871-84998ab2a946.png)
 
-**2.** Once you have extracted the `DH_CB2_RPCS3.zip` file you should see the contents extracted to the selected directory that you've chosen from the `Extract Compressed (Zipped) Folders` dialog box. Down below here is what your folder directory should look like:
+**2.** Once you have extracted the `DH_RPCS3.zip` file you should see the contents extracted to the selected directory that you've chosen from the `Extract Compressed (Zipped) Folders` dialog box. Down below here is what your folder directory should look like:
 
-![DH CB2 Fully Extracted](https://user-images.githubusercontent.com/67494727/229304489-a78eb8e9-feec-4229-8c2b-c9e99fe54adb.png)
+![DH Fully Extracted](https://user-images.githubusercontent.com/67494727/229304489-a78eb8e9-feec-4229-8c2b-c9e99fe54adb.png)
 
-**3.** Inside of the the `DH_CB2_RPCS3` folder you will need to double click the `rpcs3.exe` file, which will launch RPCS3 on your PC.
+**3.** Inside of the the `DH_RPCS3` folder you will need to double click the `rpcs3.exe` file, which will launch RPCS3 on your PC.
 
 ![Double Click RPCS3](https://user-images.githubusercontent.com/67494727/229304637-1a083290-828f-4b66-b862-f78561112eee.png)
 
