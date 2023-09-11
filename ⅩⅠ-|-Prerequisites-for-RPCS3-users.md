@@ -231,7 +231,7 @@ MD5 Hash for Version 4.90: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
 
 # PlayStation Home 1.87 Patch for MLAA:
 
-:arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the `imported_patch.yml` [here](https://github.com/DestinationHome/Destination-Home-Online/releases/latest). If you are interested to see the contents/code of this patch you can check it out our Gist [repo](https://gist.githubusercontent.com/I-Knight-I/70f1a297ae1c23d09f2d1356a6eb7d9d/raw/b679ce21b5d9d4ee374f57b63ff56df56e1c16c3/patch.yml). 
+:arrows_clockwise: | This section will detail how to patch the retail online client to fix broken textures on RPCS3. You can download the `imported_patch.yml` [here](https://github.com/DestinationHome/Destination-Home-Online/releases/latest)
 :---: | :---
   
 **1.** After you have downloaded our official `imported_patch.yml` file that has been provided to you in this guide and our [releases](https://github.com/DestinationHome/Destination-Home-Online/releases/latest) page. Ensure that your RPCS3 client is **active**.
