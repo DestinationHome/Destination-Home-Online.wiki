@@ -10,10 +10,10 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
     <tr>
         <th>Home Space</th>
         <th>Icon</th>
-        <th>:eu: EU</th>
-        <th>:us: US</th>
-        <th>:jp: JP</th>
-        <th>:hong_kong: HK</th>
+        <th>EU</th>
+        <th>US</th>
+        <th>JP</th>
+        <th>HK</th>
     </tr>
     <tr>
         <th>3D Dot Heroes</th>	
@@ -582,8 +582,7 @@ For our **beta testing** phase, all scenes will not be incorporated for our init
         <th>-</th>
         <th>May 20 2010</th>
         <th>-</th>
-    </
-tr>
+    </tr>
     <tr>
         <th>Irem - Waiting Battle Field</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/167767955-9435ac3a-a165-4d2a-90fd-2e45d69b2292.jpg"/></th>
@@ -594,7 +593,7 @@ tr>
     </tr>
     <tr>
         <th>Irem Dokisui Lounge - Japanese School</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/167279569-96fa5ead-b79d-4a3d-8e55-0006014cc671.jpg"/></th
+        <th><img src="https://user-images.githubusercontent.com/67494727/167279569-96fa5ead-b79d-4a3d-8e55-0006014cc671.jpg"/></th>
         <th>-</th>
         <th>-</th>
         <th>May 30 2011</th>
@@ -850,7 +849,7 @@ tr>
     </tr>
     <tr>
         <th>Peakvox Monsters</th>
-        <<th><img src="https://user-images.githubusercontent.com/67494727/167269607-edc7f5d2-8e9f-40f4-a552-f5444f5b609a.PNG"/></th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/167269607-edc7f5d2-8e9f-40f4-a552-f5444f5b609a.PNG"/></th>
         <th>-</th>
         <th>-</th>
         <th>February 28 2013</th>
